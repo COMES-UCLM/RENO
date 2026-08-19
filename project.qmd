@@ -1,0 +1,31 @@
+---
+title: "Project"
+subtitle: "Shear-driven NOn-linear REsponse of composites considering biaxial loads and ionizing radiation effects"
+lang: en
+toc: true
+---
+
+## Research challenge
+
+RENO addresses a central difficulty in the structural use of CFRPs: the apparent response can become strongly non-linear when it is governed by in-plane shear. Matrix plasticity and damage, fibre reorientation and multiaxial loading interact, while advanced aerospace applications may add degradation by ionising radiation.
+
+The project combines **biaxial experiments, Digital Image Correlation, standard shear testing and micromechanical modelling** to determine not only peak properties but also the evolution of stiffness, damage and residual load-bearing capacity.
+
+## Main objectives
+
+```{=html}
+<div class="card-grid">
+<div class="card"><h3>Pure shear characterization</h3><p>Advance the TC test with cruciform specimens, compare it against standardized shear methods and make the methodology more accessible.</p></div>
+<div class="card"><h3>Biaxial response & stability</h3><p>Understand non-linear effects in tensile–tensile and compression–compression tests and assess cruciform specimens for biaxial buckling studies.</p></div>
+<div class="card"><h3>Radiation & damage</h3><p>Quantify how high-energy ionising radiation modifies CFRP stiffness, strength and the shear-driven non-linear response.</p></div>
+<div class="card"><h3>Micromechanics</h3><p>Use coupled RVEs, cohesive interfaces and XFEM to connect crack initiation/propagation with apparent stiffness degradation.</p></div>
+</div>
+```
+
+## Research continuity
+
+The research sits within the COMES line on experimental and numerical characterization of composite materials, with continuity from COMMUL and BISHEAR and direct connections with RENO/CORA.
+
+```{=html}
+<div class="media-row"><div class="media-image"><img src="assets/photos/une-biaxial.jpg" alt="TC shear test"></div><div><h3>TC test with cruciform specimen</h3><p>Equal-magnitude tension–compression loading of symmetric ±45° laminates enables the shear response in principal material directions to be studied while keeping the region of interest away from the grips.</p><p><a href="https://www.une.org/encuentra-tu-norma/busca-tu-norma/norma?c=N0071374">UNE 0074:2023 →</a></p></div></div>
+```

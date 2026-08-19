@@ -1,0 +1,31 @@
+---
+title: "Proyecto"
+subtitle: "REspuesta NO-lineal gobernada por la cortadura en materiales compuestos considerando cargas biaxiales y el efecto de radiación ionizante"
+lang: es
+toc: true
+---
+
+## Reto de investigación
+
+RENO aborda una dificultad central en el uso estructural de CFRPs: la respuesta aparente puede hacerse fuertemente no lineal cuando está gobernada por la cortadura en el plano. Interactúan la plastificación y el daño de la matriz, la reorientación de las fibras y los estados multiaxiales, a lo que en aplicaciones aeroespaciales avanzadas puede añadirse la degradación por radiación ionizante.
+
+El proyecto combina **ensayos biaxiales, correlación digital de imagen, ensayos normalizados de cortadura y modelado micromecánico** para determinar no solo propiedades máximas, sino también la evolución de rigidez, daño y capacidad portante residual.
+
+## Objetivos principales
+
+```{=html}
+<div class="card-grid">
+<div class="card"><h3>Caracterización a cortadura pura</h3><p>Avanzar en el ensayo TC con probetas cruciformes, compararlo con métodos normalizados y hacer la metodología más accesible.</p></div>
+<div class="card"><h3>Respuesta biaxial y estabilidad</h3><p>Comprender los efectos no lineales en ensayos tracción–tracción y compresión–compresión y evaluar probetas cruciformes para estudiar pandeo biaxial.</p></div>
+<div class="card"><h3>Radiación y daño</h3><p>Cuantificar cómo la radiación ionizante de alta energía modifica rigidez, resistencia y respuesta no lineal gobernada por cortadura.</p></div>
+<div class="card"><h3>Micromecánica</h3><p>Usar RVEs acoplados, interfaces cohesivas y XFEM para relacionar iniciación/propagación de grietas con pérdida de rigidez aparente.</p></div>
+</div>
+```
+
+## Contexto y continuidad
+
+La investigación se desarrolla dentro de la línea de COMES sobre caracterización experimental y numérica de materiales compuestos, con continuidad desde COMMUL y BISHEAR y conexiones directas con RENO/CORA.
+
+```{=html}
+<div class="media-row"><div class="media-image"><img src="../assets/photos/une-biaxial.jpg" alt="TC shear test"></div><div><h3>Ensayo TC con probeta cruciforme</h3><p>El estado tracción–compresión de igual magnitud aplicado a laminados ±45° simétricos permite estudiar la respuesta a cortadura en las direcciones principales del material, manteniendo la región de interés alejada de las zonas de agarre.</p><p><a href="https://www.une.org/encuentra-tu-norma/busca-tu-norma/norma?c=N0071374">UNE 0074:2023 →</a></p></div></div>
+```

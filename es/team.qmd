@@ -1,0 +1,26 @@
+---
+title: "Equipo"
+lang: es
+toc: true
+---
+
+```{=html}
+<div class="team-grid">
+<div class="person-card"><div class="role">Investigador/a principal</div><h3>María del Carmen Serna Moreno</h3><p>UCLM · COMES / EIIA-To / INAIA. Ensayos biaxiales, mecánica de materiales compuestos y caracterización experimental.</p></div>
+<div class="person-card"><div class="role">Investigador/a principal</div><h3>Sergio Horta Muñoz</h3><p>UCLM · COMES / EIIA-To / INAIA. Mecánica de medios continuos, modelado de daño en CFRP, ensayos multiaxiales y micromecánica.</p></div>
+<div class="person-card"><div class="role">Equipo de investigación</div><h3>José Luis Curiel-Sosa</h3><p>University of Sheffield · mecánica computacional y modelado de daño/fractura en estructuras de material compuesto.</p></div>
+<div class="person-card"><div class="role">Equipo de trabajo / colaboración en física nuclear</div><h3>Christophe Rappold</h3><p>IEM-CSIC · colaboración en física de radiaciones/experimental para las actividades de irradiación de alta energía.</p></div>
+<div class="person-card"><div class="role">Personal investigador con cargo a proyecto</div><h3>Ayman Berrem Khalid</h3><p>UCLM · COMES / INAIA. Desarrollo del dispositivo biaxial, DIC y ensayos mecánicos; vinculado a la línea del proyecto desde octubre de 2025.</p></div>
+</div>
+```
+
+## Entidades vinculadas
+```{=html}
+<div class="logo-strip">
+<a class="logo-box" href="https://www.uclm.es/" target="_blank" rel="noopener"><img src="../assets/logos/uclm.png" alt="uclm logo"></a>
+<a class="logo-box" href="https://www.uclm.es/toledo/eiia" target="_blank" rel="noopener"><img src="../assets/logos/eiia.png" alt="eiia logo"></a>
+<a class="logo-box" href="https://uclm-inaia.github.io/" target="_blank" rel="noopener"><img src="../assets/logos/inaia.png" alt="inaia logo"></a>
+<a class="logo-box" href="https://www.uclm.es/grupos/COMES" target="_blank" rel="noopener"><img src="../assets/logos/comes.png" alt="comes logo"></a>
+<a class="logo-box" href="https://www.uclm.es/grupos/comes/transferencia/utctrames" target="_blank" rel="noopener"><img src="../assets/logos/trames.png" alt="trames logo"></a>
+</div>
+```

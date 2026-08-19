@@ -1,0 +1,33 @@
+---
+title: "Results & publications"
+lang: en
+toc: true
+---
+
+```{=html}
+<p class="section-intro">Scientific and technological outputs obtained within the RENO research line. Several results are shared with the closely connected CORA and BISHEAR projects; they are presented here when they directly support RENO objectives in biaxial testing, shear-driven non-linearity, stability, micromechanics or radiation-related applications.</p>
+```
+
+## Key publications
+
+```{=html}
+<div class="pub-grid">
+<article class="pub-card"><span class="tag">Journal article · 2026</span><h3>Comparison of the in-plane shear response of a FRP obtained by biaxial tension-compression test and standard methods</h3><p>M.C. Serna Moreno · S. Horta Muñoz · J. García-Delgado</p><p class="pub-meta">Composites Science and Technology 276 (2026) 111519</p><p><a href="https://doi.org/10.1016/j.compscitech.2026.111519">Open publication →</a></p></article>
+
+<article class="pub-card"><span class="tag">Journal article · 2026</span><h3>Buckling analysis of laminates subjected to biaxial loads using cruciform specimens</h3><p>M.C. Serna Moreno · S. Horta Muñoz</p><p class="pub-meta">Materiales Compuestos 9 (2026)</p><p><a href="https://www.scipedia.com/public/Serna_Moreno_Horta_Munoz_2025a">Open publication →</a></p></article>
+
+<article class="pub-card"><span class="tag">Micromechanics · ECCM22</span><h3>Effect of Relative Fiber Angles and Distances in Microscale Modelling of Crack Initiation and Propagation under Transverse and Shear Loading</h3><p>S. Horta Muñoz · M.C. Serna Moreno</p><p class="pub-meta">ECCM22 contribution · Oslo, 2026</p><p><a href="https://www.scipedia.com/profile/sergio.horta/contributions">Open publication / record →</a></p></article>
+
+<article class="pub-card"><span class="tag">Particle-detector applications · 2024</span><h3>First test of energy response of the micro-vertex detection system for the WASA-FRS Experiments</h3><p>S. Escrig et al. · including C. Rappold, S. Horta Muñoz and M.C. Serna Moreno</p><p class="pub-meta">Nuclear Instruments and Methods in Physics Research A 1064 (2024) 169392</p><p><a href="https://www.scopus.com/pages/publications/85193201341?origin=resultslist">Open Scopus record →</a></p></article>
+
+<article class="pub-card"><span class="tag">Journal article · 2024</span><h3>Experimental evaluation of the use of cruciform specimens for biaxial stability analysis</h3><p>M.C. Serna Moreno · S. Horta Muñoz</p><p class="pub-meta">Composites Part B: Engineering 286 (2024) 111764</p><p><a href="https://doi.org/10.1016/j.compositesb.2024.111764">Open publication →</a></p></article>
+
+<article class="pub-card"><span class="tag">Pure shear · 2024</span><h3>Analysis of the pure shear stress-strain state obtained by biaxial tension-compression test</h3><p>S. Horta Muñoz · M.C. Serna Moreno</p><p class="pub-meta">Materiales Compuestos 8 (2024)</p><p><a href="https://www.scipedia.com/public/Horta_Munoz_Serna_Moreno_2023a">Open publication →</a></p></article>
+</div>
+```
+
+## Experimental progress
+
+```{=html}
+<div class="media-row"><div class="media-image"><img src="assets/photos/rve-cracks.png" alt="Micromechanical crack simulation"></div><div><h3>From irradiation to residual mechanical response</h3><p>Specimen irradiation with high-energy heavy ions at GSI Darmstadt has been completed, followed by shear-test campaigns on irradiated and pristine CFRP coupons. Current analyses connect these experiments with microscale modelling and residual-property assessment.</p></div></div>
+```

@@ -1,0 +1,20 @@
+---
+title: "Work packages"
+lang: en
+toc: true
+---
+```{=html}
+<p class="section-intro">Work structure defined in the scientific project memorandum.</p>
+```
+```{=html}
+<div class="wp-grid">
+<div class="wp-card"><span class="tag">WP1</span><h3>Biaxial testing with cruciform specimens</h3><p>TC test for pure shear properties; fixture for uniaxial machines; TT/CC tests for biaxial stiffness; CC test for stability of bi-compressed panels.</p></div>
+<div class="wp-card"><span class="tag">WP2</span><h3>Ionising radiation effects on CFRP</h3><p>Preparation and irradiation of coupons with heavy-ion beams, micro/macro damage observation, residual stiffness and strength of irradiated specimens.</p></div>
+<div class="wp-card"><span class="tag">WP3</span><h3>Micromechanical models</h3><p>RVE generation and parametric studies, coupled RVEs for fibre scissoring and XFEM-based analysis of crack initiation, propagation and residual stiffness.</p></div>
+</div>
+```
+
+## Methods and tools
+```{=html}
+<div class="media-row"><div class="media-image"><img src="assets/photos/dic-biaxial.jpg" alt="DIC biaxial test"></div><div><h3>Experimental mechanics</h3><p>Quasi-static tests, cruciform specimens, strain gauges and Digital Image Correlation for full-field displacement and strain measurement.</p></div></div><div class="media-row reverse"><div class="media-image"><img src="assets/photos/rve-damage.jpg" alt="RVE numerical model"></div><div><h3>Numerical modelling</h3><p>ABAQUS/FEM, mesoscale progressive-damage models, micromechanics, homogenization, cohesive interfaces and XFEM.</p></div></div>
+```

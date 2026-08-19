@@ -1,0 +1,26 @@
+---
+title: "Team"
+lang: en
+toc: true
+---
+
+```{=html}
+<div class="team-grid">
+<div class="person-card"><div class="role">Principal Investigator</div><h3>María del Carmen Serna Moreno</h3><p>UCLM · COMES / EIIA-To / INAIA. Biaxial testing, composite mechanics and experimental characterization.</p></div>
+<div class="person-card"><div class="role">Principal Investigator</div><h3>Sergio Horta Muñoz</h3><p>UCLM · COMES / EIIA-To / INAIA. Continuum mechanics, CFRP damage modelling, multiaxial testing and micromechanics.</p></div>
+<div class="person-card"><div class="role">Research team</div><h3>José Luis Curiel-Sosa</h3><p>University of Sheffield · computational mechanics and damage/fracture modelling of composite structures.</p></div>
+<div class="person-card"><div class="role">Work team / nuclear-physics collaboration</div><h3>Christophe Rappold</h3><p>IEM-CSIC · radiation/experimental physics collaboration supporting the high-energy irradiation activities.</p></div>
+<div class="person-card"><div class="role">Project-funded research staff</div><h3>Ayman Berrem Khalid</h3><p>UCLM · COMES / INAIA. Biaxial fixture development, DIC and mechanical testing; associated with the project line since October 2025.</p></div>
+</div>
+```
+
+## Affiliated institutions
+```{=html}
+<div class="logo-strip">
+<a class="logo-box" href="https://www.uclm.es/" target="_blank" rel="noopener"><img src="assets/logos/uclm.png" alt="uclm logo"></a>
+<a class="logo-box" href="https://www.uclm.es/toledo/eiia" target="_blank" rel="noopener"><img src="assets/logos/eiia.png" alt="eiia logo"></a>
+<a class="logo-box" href="https://uclm-inaia.github.io/" target="_blank" rel="noopener"><img src="assets/logos/inaia.png" alt="inaia logo"></a>
+<a class="logo-box" href="https://www.uclm.es/grupos/COMES" target="_blank" rel="noopener"><img src="assets/logos/comes.png" alt="comes logo"></a>
+<a class="logo-box" href="https://www.uclm.es/grupos/comes/transferencia/utctrames" target="_blank" rel="noopener"><img src="assets/logos/trames.png" alt="trames logo"></a>
+</div>
+```

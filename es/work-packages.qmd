@@ -1,0 +1,20 @@
+---
+title: "Paquetes de trabajo"
+lang: es
+toc: true
+---
+```{=html}
+<p class="section-intro">Estructura de trabajo definida en la memoria científica del proyecto.</p>
+```
+```{=html}
+<div class="wp-grid">
+<div class="wp-card"><span class="tag">PT1</span><h3>Ensayos biaxiales con probetas cruciformes</h3><p>Ensayo TC para propiedades a cortadura pura; dispositivo para máquinas uniaxiales; ensayos TT/CC para rigidez biaxial; ensayo CC para estabilidad de placas bicomprimidas.</p></div>
+<div class="wp-card"><span class="tag">PT2</span><h3>Efecto de la radiación ionizante en CFRP</h3><p>Preparación e irradiación de probetas con haces de iones pesados, observación del daño micro/macro y determinación de rigidez y resistencia residuales.</p></div>
+<div class="wp-card"><span class="tag">PT3</span><h3>Modelos micromecánicos</h3><p>Generación y análisis paramétrico de RVEs, RVEs acoplados para la reorientación de fibras y análisis XFEM de iniciación, propagación de grietas y rigidez residual.</p></div>
+</div>
+```
+
+## Métodos y herramientas
+```{=html}
+<div class="media-row"><div class="media-image"><img src="../assets/photos/dic-biaxial.jpg" alt="DIC biaxial test"></div><div><h3>Experimental mechanics</h3><p>Ensayos cuasi-estáticos, probetas cruciformes, extensometría y correlación digital de imagen para medir campos completos de desplazamiento y deformación.</p></div></div><div class="media-row reverse"><div class="media-image"><img src="../assets/photos/rve-damage.jpg" alt="RVE numerical model"></div><div><h3>Modelado numérico</h3><p>ABAQUS/FEM, modelos mesoescala de daño progresivo, micromecánica, homogeneización, interfaces cohesivas y XFEM.</p></div></div>
+```

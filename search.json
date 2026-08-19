@@ -182,20 +182,6 @@
     "text": "Transferencia tecnológica\nDispositivo biaxial para máquina uniaxialEl desarrollo del dispositivo constituye una de las principales vías de transferencia: busca ampliar el acceso al ensayo TC sin requerir una máquina biaxial dedicada. La solicitud nacional de modelo de utilidad U202532647 está en evaluación."
   },
   {
-    "objectID": "CHANGELOG_v0.3.html",
-    "href": "CHANGELOG_v0.3.html",
-    "title": "v0.3 updates",
-    "section": "",
-    "text": "v0.3 updates\n\nCorrected event links for MATCOMP25, Science for Industry (S4i), TransformaCLM 2025 and ECCM22.\nAdded the WASA-FRS micro-vertex detector publication.\nAdded the biaxial buckling publication and the pure-shear stress-strain publication.\nUpdated both English and Spanish result pages."
-  },
-  {
-    "objectID": "CHANGELOG_v0.2.html",
-    "href": "CHANGELOG_v0.2.html",
-    "title": "v0.2 fixes",
-    "section": "",
-    "text": "v0.2 fixes\n\nRemoved unsupported attributes: from navbar items in _quarto.yml; language styling remains handled by the existing JavaScript helper.\nWrapped all custom HTML in explicit raw HTML blocks so nested cards, logos and project hero sections render as HTML rather than code.\nSpanish version retained; English remains the main language."
-  },
-  {
     "objectID": "dissemination.html",
     "href": "dissemination.html",
     "title": "Dissemination & transfer",

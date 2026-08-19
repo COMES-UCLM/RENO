@@ -1,0 +1,408 @@
+[
+  {
+    "objectID": "work-packages.html",
+    "href": "work-packages.html",
+    "title": "Work packages",
+    "section": "",
+    "text": "Work structure defined in the scientific project memorandum."
+  },
+  {
+    "objectID": "work-packages.html#methods-and-tools",
+    "href": "work-packages.html#methods-and-tools",
+    "title": "Work packages",
+    "section": "Methods and tools",
+    "text": "Methods and tools\nExperimental mechanicsQuasi-static tests, cruciform specimens, strain gauges and Digital Image Correlation for full-field displacement and strain measurement.Numerical modellingABAQUS/FEM, mesoscale progressive-damage models, micromechanics, homogenization, cohesive interfaces and XFEM."
+  },
+  {
+    "objectID": "VALIDATION_v0.2.html",
+    "href": "VALIDATION_v0.2.html",
+    "title": "Validation v0.2",
+    "section": "",
+    "text": "Validation v0.2\n\n_quarto.yml parsed as valid YAML.\nUnsupported navbar:right:attributes removed.\nEvery .qmd was passed through Pandoc 3.1.11.1 and checked for escaped custom HTML blocks.\nEnglish remains the main language; Spanish version retained.\n\nFinal quarto preview / quarto render should be executed with the local Quarto installation."
+  },
+  {
+    "objectID": "results.html",
+    "href": "results.html",
+    "title": "Results & publications",
+    "section": "",
+    "text": "Scientific and technological outputs obtained within the RENO research line. Several results are shared with the closely connected CORA and BISHEAR projects; they are presented here when they directly support RENO objectives in biaxial testing, shear-driven non-linearity, stability, micromechanics or radiation-related applications."
+  },
+  {
+    "objectID": "results.html#key-publications",
+    "href": "results.html#key-publications",
+    "title": "Results & publications",
+    "section": "Key publications",
+    "text": "Key publications\n\nJournal article · 2026Comparison of the in-plane shear response of a FRP obtained by biaxial tension-compression test and standard methodsM.C. Serna Moreno · S. Horta Muñoz · J. García-DelgadoComposites Science and Technology 276 (2026) 111519Open publication →\n\nJournal article · 2026Buckling analysis of laminates subjected to biaxial loads using cruciform specimensM.C. Serna Moreno · S. Horta MuñozMateriales Compuestos 9 (2026)Open publication →\n\nMicromechanics · ECCM22Effect of Relative Fiber Angles and Distances in Microscale Modelling of Crack Initiation and Propagation under Transverse and Shear LoadingS. Horta Muñoz · M.C. Serna MorenoECCM22 contribution · Oslo, 2026Open publication / record →\n\nParticle-detector applications · 2024First test of energy response of the micro-vertex detection system for the WASA-FRS ExperimentsS. Escrig et al. · including C. Rappold, S. Horta Muñoz and M.C. Serna MorenoNuclear Instruments and Methods in Physics Research A 1064 (2024) 169392Open Scopus record →\n\nJournal article · 2024Experimental evaluation of the use of cruciform specimens for biaxial stability analysisM.C. Serna Moreno · S. Horta MuñozComposites Part B: Engineering 286 (2024) 111764Open publication →\n\nPure shear · 2024Analysis of the pure shear stress-strain state obtained by biaxial tension-compression testS. Horta Muñoz · M.C. Serna MorenoMateriales Compuestos 8 (2024)Open publication →"
+  },
+  {
+    "objectID": "results.html#experimental-progress",
+    "href": "results.html#experimental-progress",
+    "title": "Results & publications",
+    "section": "Experimental progress",
+    "text": "Experimental progress\nFrom irradiation to residual mechanical responseSpecimen irradiation with high-energy heavy ions at GSI Darmstadt has been completed, followed by shear-test campaigns on irradiated and pristine CFRP coupons. Current analyses connect these experiments with microscale modelling and residual-property assessment."
+  },
+  {
+    "objectID": "project.html",
+    "href": "project.html",
+    "title": "Project",
+    "section": "",
+    "text": "RENO addresses a central difficulty in the structural use of CFRPs: the apparent response can become strongly non-linear when it is governed by in-plane shear. Matrix plasticity and damage, fibre reorientation and multiaxial loading interact, while advanced aerospace applications may add degradation by ionising radiation.\nThe project combines biaxial experiments, Digital Image Correlation, standard shear testing and micromechanical modelling to determine not only peak properties but also the evolution of stiffness, damage and residual load-bearing capacity."
+  },
+  {
+    "objectID": "project.html#research-challenge",
+    "href": "project.html#research-challenge",
+    "title": "Project",
+    "section": "",
+    "text": "RENO addresses a central difficulty in the structural use of CFRPs: the apparent response can become strongly non-linear when it is governed by in-plane shear. Matrix plasticity and damage, fibre reorientation and multiaxial loading interact, while advanced aerospace applications may add degradation by ionising radiation.\nThe project combines biaxial experiments, Digital Image Correlation, standard shear testing and micromechanical modelling to determine not only peak properties but also the evolution of stiffness, damage and residual load-bearing capacity."
+  },
+  {
+    "objectID": "project.html#main-objectives",
+    "href": "project.html#main-objectives",
+    "title": "Project",
+    "section": "Main objectives",
+    "text": "Main objectives\n\nPure shear characterizationAdvance the TC test with cruciform specimens, compare it against standardized shear methods and make the methodology more accessible.\nBiaxial response & stabilityUnderstand non-linear effects in tensile–tensile and compression–compression tests and assess cruciform specimens for biaxial buckling studies.\nRadiation & damageQuantify how high-energy ionising radiation modifies CFRP stiffness, strength and the shear-driven non-linear response.\nMicromechanicsUse coupled RVEs, cohesive interfaces and XFEM to connect crack initiation/propagation with apparent stiffness degradation."
+  },
+  {
+    "objectID": "project.html#research-continuity",
+    "href": "project.html#research-continuity",
+    "title": "Project",
+    "section": "Research continuity",
+    "text": "Research continuity\nThe research sits within the COMES line on experimental and numerical characterization of composite materials, with continuity from COMMUL and BISHEAR and direct connections with RENO/CORA.\nTC test with cruciform specimenEqual-magnitude tension–compression loading of symmetric ±45° laminates enables the shear response in principal material directions to be studied while keeping the region of interest away from the grips.UNE 0074:2023 →"
+  },
+  {
+    "objectID": "impact.html",
+    "href": "impact.html",
+    "title": "Funding & impact",
+    "section": "",
+    "text": "Project PID2022-137387OB-I00 funded under the 2022 Knowledge Generation Projects programme. Funding information and acknowledgements use MICIU/AEI and ERDF/FEDER as applicable to project outputs."
+  },
+  {
+    "objectID": "impact.html#funding-bodies-call",
+    "href": "impact.html#funding-bodies-call",
+    "title": "Funding & impact",
+    "section": "",
+    "text": "Project PID2022-137387OB-I00 funded under the 2022 Knowledge Generation Projects programme. Funding information and acknowledgements use MICIU/AEI and ERDF/FEDER as applicable to project outputs."
+  },
+  {
+    "objectID": "impact.html#expected-impact",
+    "href": "impact.html#expected-impact",
+    "title": "Funding & impact",
+    "section": "Expected impact",
+    "text": "Expected impact\nScientificReliable shear properties, better interpretation of biaxial tests and new damage-informed micromechanical models.IndustrialTesting methodologies and transferable fixtures intended to make high-quality biaxial characterization accessible to more laboratories.Aerospace & sustainabilityMore realistic allowables can reduce unnecessary overdesign; radiation-damage knowledge supports reusable and damage-tolerant composite structures.\nFrom testing to designThe common thread is to reduce experimental uncertainty and turn it into more reliable properties for design, predictive simulation, standardization and transfer."
+  },
+  {
+    "objectID": "impact.html#institutions",
+    "href": "impact.html#institutions",
+    "title": "Funding & impact",
+    "section": "Institutions",
+    "text": "Institutions"
+  },
+  {
+    "objectID": "es/work-packages.html",
+    "href": "es/work-packages.html",
+    "title": "Paquetes de trabajo",
+    "section": "",
+    "text": "Estructura de trabajo definida en la memoria científica del proyecto."
+  },
+  {
+    "objectID": "es/work-packages.html#métodos-y-herramientas",
+    "href": "es/work-packages.html#métodos-y-herramientas",
+    "title": "Paquetes de trabajo",
+    "section": "Métodos y herramientas",
+    "text": "Métodos y herramientas\nExperimental mechanicsEnsayos cuasi-estáticos, probetas cruciformes, extensometría y correlación digital de imagen para medir campos completos de desplazamiento y deformación.Modelado numéricoABAQUS/FEM, modelos mesoescala de daño progresivo, micromecánica, homogeneización, interfaces cohesivas y XFEM."
+  },
+  {
+    "objectID": "es/results.html",
+    "href": "es/results.html",
+    "title": "Resultados y publicaciones",
+    "section": "",
+    "text": "Resultados científicos y tecnológicos obtenidos dentro de la línea de RENO. Varios resultados son compartidos con los proyectos estrechamente relacionados CORA y BISHEAR; se muestran aquí cuando apoyan directamente los objetivos de RENO en ensayos biaxiales, no linealidad gobernada por cortadura, estabilidad, micromecánica o aplicaciones sometidas a radiación."
+  },
+  {
+    "objectID": "es/results.html#publicaciones-principales",
+    "href": "es/results.html#publicaciones-principales",
+    "title": "Resultados y publicaciones",
+    "section": "Publicaciones principales",
+    "text": "Publicaciones principales\n\nArtículo científico · 2026Comparison of the in-plane shear response of a FRP obtained by biaxial tension-compression test and standard methodsM.C. Serna Moreno · S. Horta Muñoz · J. García-DelgadoComposites Science and Technology 276 (2026) 111519Abrir publicación →\n\nArtículo científico · 2026Buckling analysis of laminates subjected to biaxial loads using cruciform specimensM.C. Serna Moreno · S. Horta MuñozMateriales Compuestos 9 (2026)Abrir publicación →\n\nMicromecánica · ECCM22Effect of Relative Fiber Angles and Distances in Microscale Modelling of Crack Initiation and Propagation under Transverse and Shear LoadingS. Horta Muñoz · M.C. Serna MorenoComunicación ECCM22 · Oslo, 2026Abrir publicación / registro →\n\nAplicaciones en detectores · 2024First test of energy response of the micro-vertex detection system for the WASA-FRS ExperimentsS. Escrig et al. · incluyendo C. Rappold, S. Horta Muñoz y M.C. Serna MorenoNuclear Instruments and Methods in Physics Research A 1064 (2024) 169392Abrir registro en Scopus →\n\nArtículo científico · 2024Experimental evaluation of the use of cruciform specimens for biaxial stability analysisM.C. Serna Moreno · S. Horta MuñozComposites Part B: Engineering 286 (2024) 111764Abrir publicación →\n\nCortadura pura · 2024Analysis of the pure shear stress-strain state obtained by biaxial tension-compression testS. Horta Muñoz · M.C. Serna MorenoMateriales Compuestos 8 (2024)Abrir publicación →"
+  },
+  {
+    "objectID": "es/results.html#avance-experimental",
+    "href": "es/results.html#avance-experimental",
+    "title": "Resultados y publicaciones",
+    "section": "Avance experimental",
+    "text": "Avance experimental\nDe la irradiación a la respuesta mecánica residualSe ha completado la irradiación de probetas con iones pesados de alta energía en GSI Darmstadt, seguida de campañas de ensayos de cortadura sobre CFRP irradiado y de referencia. Los análisis actuales conectan estos ensayos con el modelado a microescala y la evaluación de propiedades residuales."
+  },
+  {
+    "objectID": "es/index.html",
+    "href": "es/index.html",
+    "title": "RENO",
+    "section": "",
+    "text": "COMES · UCLM · INAIARENO estudia cómo la no linealidad gobernada por la cortadura, el daño y la reorientación de fibras condicionan la respuesta mecánica de laminados CFRP ante cargas biaxiales, y cómo la radiación ionizante puede modificar sus prestaciones residuales.Proyecto de investigación financiado · en ejecuciónConocer el proyectoResultados"
+  },
+  {
+    "objectID": "es/index.html#tres-escalas-conectadas",
+    "href": "es/index.html#tres-escalas-conectadas",
+    "title": "RENO",
+    "section": "Tres escalas conectadas",
+    "text": "Tres escalas conectadas\nRENO conecta la escala probeta/laminado de los ensayos biaxiales, la microescala de fisuración de matriz e interacción fibra–matriz y la escala de aplicación, donde las propiedades residuales y la exposición a radiación influyen en el diseño ligero y durable."
+  },
+  {
+    "objectID": "es/index.html#entidades-e-infraestructura",
+    "href": "es/index.html#entidades-e-infraestructura",
+    "title": "RENO",
+    "section": "Entidades e infraestructura",
+    "text": "Entidades e infraestructura"
+  },
+  {
+    "objectID": "es/index.html#financiación",
+    "href": "es/index.html#financiación",
+    "title": "RENO",
+    "section": "Financiación",
+    "text": "Financiación\n\n\n\n\n\nProyecto PID2022-137387OB-I00 financiado en la convocatoria 2022 de Proyectos de Generación de Conocimiento. En los resultados del proyecto se emplean los reconocimientos MICIU/AEI y FEDER según corresponda."
+  },
+  {
+    "objectID": "es/index.html#resultados-destacados",
+    "href": "es/index.html#resultados-destacados",
+    "title": "RENO",
+    "section": "Resultados destacados",
+    "text": "Resultados destacados\n\nResearch outputExperimental evaluation of the use of cruciform specimens for biaxial stability analysisM.C. Serna Moreno · S. Horta MuñozComposites Part B: Engineering 286 (2024) 111764Open publication / record →\nResearch outputComparison of the in-plane shear response of a FRP obtained by biaxial tension-compression test and standard methodsM.C. Serna Moreno · S. Horta Muñoz · J. García-DelgadoComposites Science and Technology 276 (2026) 111519Open publication / record →\nResearch outputEffect of Relative Fiber Angles and Distances in Microscale Modelling of Crack Initiation and Propagation under Transverse and Shear LoadingS. Horta Muñoz · M.C. Serna MorenoMateriales Compuestos · online first / ECCM22 contributionOpen publication / record →"
+  },
+  {
+    "objectID": "es/dissemination.html",
+    "href": "es/dissemination.html",
+    "title": "Difusión y transferencia",
+    "section": "",
+    "text": "Selección de congresos, webinars y foros de transferencia especialmente ligados a la línea de investigación."
+  },
+  {
+    "objectID": "es/dissemination.html#transferencia-tecnológica",
+    "href": "es/dissemination.html#transferencia-tecnológica",
+    "title": "Difusión y transferencia",
+    "section": "Transferencia tecnológica",
+    "text": "Transferencia tecnológica\nDispositivo biaxial para máquina uniaxialEl desarrollo del dispositivo constituye una de las principales vías de transferencia: busca ampliar el acceso al ensayo TC sin requerir una máquina biaxial dedicada. La solicitud nacional de modelo de utilidad U202532647 está en evaluación."
+  },
+  {
+    "objectID": "CHANGELOG_v0.3.html",
+    "href": "CHANGELOG_v0.3.html",
+    "title": "v0.3 updates",
+    "section": "",
+    "text": "v0.3 updates\n\nCorrected event links for MATCOMP25, Science for Industry (S4i), TransformaCLM 2025 and ECCM22.\nAdded the WASA-FRS micro-vertex detector publication.\nAdded the biaxial buckling publication and the pure-shear stress-strain publication.\nUpdated both English and Spanish result pages."
+  },
+  {
+    "objectID": "CHANGELOG_v0.2.html",
+    "href": "CHANGELOG_v0.2.html",
+    "title": "v0.2 fixes",
+    "section": "",
+    "text": "v0.2 fixes\n\nRemoved unsupported attributes: from navbar items in _quarto.yml; language styling remains handled by the existing JavaScript helper.\nWrapped all custom HTML in explicit raw HTML blocks so nested cards, logos and project hero sections render as HTML rather than code.\nSpanish version retained; English remains the main language."
+  },
+  {
+    "objectID": "dissemination.html",
+    "href": "dissemination.html",
+    "title": "Dissemination & transfer",
+    "section": "",
+    "text": "Selected conferences, webinars and transfer forums closely linked to the research line."
+  },
+  {
+    "objectID": "dissemination.html#technology-transfer",
+    "href": "dissemination.html#technology-transfer",
+    "title": "Dissemination & transfer",
+    "section": "Technology transfer",
+    "text": "Technology transfer\nBiaxial fixture for a uniaxial testing machineThe fixture is one of the main transfer routes: it aims to broaden access to the TC test without requiring a dedicated biaxial machine. National utility-model application U202532647 is under examination."
+  },
+  {
+    "objectID": "es/impact.html",
+    "href": "es/impact.html",
+    "title": "Financiación e impacto",
+    "section": "",
+    "text": "Proyecto PID2022-137387OB-I00 financiado en la convocatoria 2022 de Proyectos de Generación de Conocimiento. En los resultados del proyecto se emplean los reconocimientos MICIU/AEI y FEDER según corresponda."
+  },
+  {
+    "objectID": "es/impact.html#entidades-financiadoras-convocatoria",
+    "href": "es/impact.html#entidades-financiadoras-convocatoria",
+    "title": "Financiación e impacto",
+    "section": "",
+    "text": "Proyecto PID2022-137387OB-I00 financiado en la convocatoria 2022 de Proyectos de Generación de Conocimiento. En los resultados del proyecto se emplean los reconocimientos MICIU/AEI y FEDER según corresponda."
+  },
+  {
+    "objectID": "es/impact.html#impacto-esperado",
+    "href": "es/impact.html#impacto-esperado",
+    "title": "Financiación e impacto",
+    "section": "Impacto esperado",
+    "text": "Impacto esperado\nCientíficoPropiedades a cortadura fiables, mejor interpretación de ensayos biaxiales y nuevos modelos micromecánicos informados por el daño.IndustrialMetodologías y utillaje transferible para hacer accesible la caracterización biaxial de alta calidad a más laboratorios.Aeroespacial y sostenibilidadAdmisibles más realistas pueden reducir el sobredimensionamiento; el conocimiento del daño por radiación apoya estructuras reutilizables y tolerantes al daño.\nDel ensayo al diseñoEl hilo común de la línea es reducir incertidumbre experimental y convertirla en propiedades más fiables para diseño, simulación predictiva, normalización y transferencia."
+  },
+  {
+    "objectID": "es/impact.html#instituciones",
+    "href": "es/impact.html#instituciones",
+    "title": "Financiación e impacto",
+    "section": "Instituciones",
+    "text": "Instituciones"
+  },
+  {
+    "objectID": "es/project.html",
+    "href": "es/project.html",
+    "title": "Proyecto",
+    "section": "",
+    "text": "RENO aborda una dificultad central en el uso estructural de CFRPs: la respuesta aparente puede hacerse fuertemente no lineal cuando está gobernada por la cortadura en el plano. Interactúan la plastificación y el daño de la matriz, la reorientación de las fibras y los estados multiaxiales, a lo que en aplicaciones aeroespaciales avanzadas puede añadirse la degradación por radiación ionizante.\nEl proyecto combina ensayos biaxiales, correlación digital de imagen, ensayos normalizados de cortadura y modelado micromecánico para determinar no solo propiedades máximas, sino también la evolución de rigidez, daño y capacidad portante residual."
+  },
+  {
+    "objectID": "es/project.html#reto-de-investigación",
+    "href": "es/project.html#reto-de-investigación",
+    "title": "Proyecto",
+    "section": "",
+    "text": "RENO aborda una dificultad central en el uso estructural de CFRPs: la respuesta aparente puede hacerse fuertemente no lineal cuando está gobernada por la cortadura en el plano. Interactúan la plastificación y el daño de la matriz, la reorientación de las fibras y los estados multiaxiales, a lo que en aplicaciones aeroespaciales avanzadas puede añadirse la degradación por radiación ionizante.\nEl proyecto combina ensayos biaxiales, correlación digital de imagen, ensayos normalizados de cortadura y modelado micromecánico para determinar no solo propiedades máximas, sino también la evolución de rigidez, daño y capacidad portante residual."
+  },
+  {
+    "objectID": "es/project.html#objetivos-principales",
+    "href": "es/project.html#objetivos-principales",
+    "title": "Proyecto",
+    "section": "Objetivos principales",
+    "text": "Objetivos principales\n\nCaracterización a cortadura puraAvanzar en el ensayo TC con probetas cruciformes, compararlo con métodos normalizados y hacer la metodología más accesible.\nRespuesta biaxial y estabilidadComprender los efectos no lineales en ensayos tracción–tracción y compresión–compresión y evaluar probetas cruciformes para estudiar pandeo biaxial.\nRadiación y dañoCuantificar cómo la radiación ionizante de alta energía modifica rigidez, resistencia y respuesta no lineal gobernada por cortadura.\nMicromecánicaUsar RVEs acoplados, interfaces cohesivas y XFEM para relacionar iniciación/propagación de grietas con pérdida de rigidez aparente."
+  },
+  {
+    "objectID": "es/project.html#contexto-y-continuidad",
+    "href": "es/project.html#contexto-y-continuidad",
+    "title": "Proyecto",
+    "section": "Contexto y continuidad",
+    "text": "Contexto y continuidad\nLa investigación se desarrolla dentro de la línea de COMES sobre caracterización experimental y numérica de materiales compuestos, con continuidad desde COMMUL y BISHEAR y conexiones directas con RENO/CORA.\nEnsayo TC con probeta cruciformeEl estado tracción–compresión de igual magnitud aplicado a laminados ±45° simétricos permite estudiar la respuesta a cortadura en las direcciones principales del material, manteniendo la región de interés alejada de las zonas de agarre.UNE 0074:2023 →"
+  },
+  {
+    "objectID": "es/team.html",
+    "href": "es/team.html",
+    "title": "Equipo",
+    "section": "",
+    "text": "Investigador/a principalUCLM · COMES / EIIA-To / INAIA. Ensayos biaxiales, mecánica de materiales compuestos y caracterización experimental.\nInvestigador/a principalUCLM · COMES / EIIA-To / INAIA. Mecánica de medios continuos, modelado de daño en CFRP, ensayos multiaxiales y micromecánica.\nEquipo de investigaciónUniversity of Sheffield · mecánica computacional y modelado de daño/fractura en estructuras de material compuesto.\nEquipo de trabajo / colaboración en física nuclearIEM-CSIC · colaboración en física de radiaciones/experimental para las actividades de irradiación de alta energía.\nPersonal investigador con cargo a proyectoUCLM · COMES / INAIA. Desarrollo del dispositivo biaxial, DIC y ensayos mecánicos; vinculado a la línea del proyecto desde octubre de 2025."
+  },
+  {
+    "objectID": "es/team.html#entidades-vinculadas",
+    "href": "es/team.html#entidades-vinculadas",
+    "title": "Equipo",
+    "section": "Entidades vinculadas",
+    "text": "Entidades vinculadas"
+  },
+  {
+    "objectID": "GUIA_PUBLICACION_GITHUB.html",
+    "href": "GUIA_PUBLICACION_GITHUB.html",
+    "title": "Publicación de las webs Quarto en GitHub Pages",
+    "section": "",
+    "text": "Web personal: repositorio TU_USUARIO.github.io en tu cuenta personal.\nRENO: repositorio público reno en la organización comes-uclm.\nCORA: repositorio público cora en la organización comes-uclm.\nCARLA: repositorio carla cuando se decida publicarlo; mientras tanto puede mantenerse local/privado.\nBISHEAR: no modificar el repositorio existente que sirve https://comes-uclm.github.io/.\n\nLos archivos fuente (.qmd, _quarto.yml, styles.css, assets/, etc.) se guardan en la rama main. La carpeta _site/ NO se sube: Quarto la vuelve a generar. quarto publish gh-pages crea y actualiza la rama gh-pages con el HTML renderizado.\n\n\n\n\nCrear en GitHub un repositorio vacío y público. No añadir README, licencia ni .gitignore desde la web.\nAbrir Git Bash o Terminal en la carpeta del proyecto.\nEjecutar:\n\ngit init\ngit branch -M main\ngit add .\ngit commit -m \"Initial Quarto website\"\ngit remote add origin https://github.com/OWNER/REPOSITORY.git\ngit push -u origin main\n\nPublicar:\n\nquarto publish gh-pages\nEn los sitios de proyecto (comes-uclm.github.io/reno/, etc.), GitHub suele detectar automáticamente la rama gh-pages. Si no lo hace: Repository &gt; Settings &gt; Pages &gt; Source: Deploy from a branch &gt; Branch: gh-pages &gt; / (root) &gt; Save.\n\n\n\nDespués de editar y comprobar con quarto preview:\ngit add .\ngit commit -m \"Update website\"\ngit push\nquarto publish gh-pages\nTambién puede ejecutarse PUBLISH_GITHUB_WINDOWS.bat para el último paso.\n\n\n\nEl repositorio debe llamarse exactamente TU_USUARIO.github.io. Tras el primer quarto publish gh-pages, entrar en Settings &gt; Pages y seleccionar manualmente gh-pages como rama de publicación, porque los sitios de usuario/organización usan un comportamiento distinto a los sitios de proyecto."
+  },
+  {
+    "objectID": "GUIA_PUBLICACION_GITHUB.html#estructura-recomendada",
+    "href": "GUIA_PUBLICACION_GITHUB.html#estructura-recomendada",
+    "title": "Publicación de las webs Quarto en GitHub Pages",
+    "section": "",
+    "text": "Web personal: repositorio TU_USUARIO.github.io en tu cuenta personal.\nRENO: repositorio público reno en la organización comes-uclm.\nCORA: repositorio público cora en la organización comes-uclm.\nCARLA: repositorio carla cuando se decida publicarlo; mientras tanto puede mantenerse local/privado.\nBISHEAR: no modificar el repositorio existente que sirve https://comes-uclm.github.io/.\n\nLos archivos fuente (.qmd, _quarto.yml, styles.css, assets/, etc.) se guardan en la rama main. La carpeta _site/ NO se sube: Quarto la vuelve a generar. quarto publish gh-pages crea y actualiza la rama gh-pages con el HTML renderizado."
+  },
+  {
+    "objectID": "GUIA_PUBLICACION_GITHUB.html#primera-publicación-de-un-proyecto",
+    "href": "GUIA_PUBLICACION_GITHUB.html#primera-publicación-de-un-proyecto",
+    "title": "Publicación de las webs Quarto en GitHub Pages",
+    "section": "",
+    "text": "Crear en GitHub un repositorio vacío y público. No añadir README, licencia ni .gitignore desde la web.\nAbrir Git Bash o Terminal en la carpeta del proyecto.\nEjecutar:\n\ngit init\ngit branch -M main\ngit add .\ngit commit -m \"Initial Quarto website\"\ngit remote add origin https://github.com/OWNER/REPOSITORY.git\ngit push -u origin main\n\nPublicar:\n\nquarto publish gh-pages\nEn los sitios de proyecto (comes-uclm.github.io/reno/, etc.), GitHub suele detectar automáticamente la rama gh-pages. Si no lo hace: Repository &gt; Settings &gt; Pages &gt; Source: Deploy from a branch &gt; Branch: gh-pages &gt; / (root) &gt; Save."
+  },
+  {
+    "objectID": "GUIA_PUBLICACION_GITHUB.html#actualizaciones-posteriores",
+    "href": "GUIA_PUBLICACION_GITHUB.html#actualizaciones-posteriores",
+    "title": "Publicación de las webs Quarto en GitHub Pages",
+    "section": "",
+    "text": "Después de editar y comprobar con quarto preview:\ngit add .\ngit commit -m \"Update website\"\ngit push\nquarto publish gh-pages\nTambién puede ejecutarse PUBLISH_GITHUB_WINDOWS.bat para el último paso."
+  },
+  {
+    "objectID": "GUIA_PUBLICACION_GITHUB.html#web-personal",
+    "href": "GUIA_PUBLICACION_GITHUB.html#web-personal",
+    "title": "Publicación de las webs Quarto en GitHub Pages",
+    "section": "",
+    "text": "El repositorio debe llamarse exactamente TU_USUARIO.github.io. Tras el primer quarto publish gh-pages, entrar en Settings &gt; Pages y seleccionar manualmente gh-pages como rama de publicación, porque los sitios de usuario/organización usan un comportamiento distinto a los sitios de proyecto."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "RENO",
+    "section": "",
+    "text": "COMES · UCLM · INAIARENO investigates how shear-driven non-linearity, damage and fibre reorientation govern the mechanical response of CFRP laminates under biaxial loading, and how ionising radiation can modify their residual performance.Funded research project · ongoingExplore the projectResults"
+  },
+  {
+    "objectID": "index.html#three-connected-scales",
+    "href": "index.html#three-connected-scales",
+    "title": "RENO",
+    "section": "Three connected scales",
+    "text": "Three connected scales\nRENO connects the coupon/laminate scale of biaxial tests, the micro-scale of matrix cracking and fibre–matrix interaction, and the application scale where residual properties and radiation exposure influence durable lightweight design."
+  },
+  {
+    "objectID": "index.html#institutions-and-research-infrastructure",
+    "href": "index.html#institutions-and-research-infrastructure",
+    "title": "RENO",
+    "section": "Institutions and research infrastructure",
+    "text": "Institutions and research infrastructure"
+  },
+  {
+    "objectID": "index.html#funding",
+    "href": "index.html#funding",
+    "title": "RENO",
+    "section": "Funding",
+    "text": "Funding\n\n\n\n\n\nProject PID2022-137387OB-I00 funded under the 2022 Knowledge Generation Projects programme. Funding information and acknowledgements use MICIU/AEI and ERDF/FEDER as applicable to project outputs."
+  },
+  {
+    "objectID": "index.html#featured-outputs",
+    "href": "index.html#featured-outputs",
+    "title": "RENO",
+    "section": "Featured outputs",
+    "text": "Featured outputs\n\nResearch outputExperimental evaluation of the use of cruciform specimens for biaxial stability analysisM.C. Serna Moreno · S. Horta MuñozComposites Part B: Engineering 286 (2024) 111764Open publication / record →\nResearch outputComparison of the in-plane shear response of a FRP obtained by biaxial tension-compression test and standard methodsM.C. Serna Moreno · S. Horta Muñoz · J. García-DelgadoComposites Science and Technology 276 (2026) 111519Open publication / record →\nResearch outputEffect of Relative Fiber Angles and Distances in Microscale Modelling of Crack Initiation and Propagation under Transverse and Shear LoadingS. Horta Muñoz · M.C. Serna MorenoMateriales Compuestos · online first / ECCM22 contributionOpen publication / record →"
+  },
+  {
+    "objectID": "README_FIRST.html",
+    "href": "README_FIRST.html",
+    "title": "RENO project website · Quarto",
+    "section": "",
+    "text": "English is the main language and es/ contains the Spanish version.\n\n\nWindows: double-click PREVIEW_WINDOWS.bat.\nCommand line: quarto preview\n\n\n\nWindows: RENDER_WINDOWS.bat, or quarto render.\n\n\n\nRecommended repository: comes-uclm/reno Expected Pages URL: https://comes-uclm.github.io/reno/\n\n\n\nFunded research project · ongoing"
+  },
+  {
+    "objectID": "README_FIRST.html#local-preview",
+    "href": "README_FIRST.html#local-preview",
+    "title": "RENO project website · Quarto",
+    "section": "",
+    "text": "Windows: double-click PREVIEW_WINDOWS.bat.\nCommand line: quarto preview"
+  },
+  {
+    "objectID": "README_FIRST.html#render",
+    "href": "README_FIRST.html#render",
+    "title": "RENO project website · Quarto",
+    "section": "",
+    "text": "Windows: RENDER_WINDOWS.bat, or quarto render."
+  },
+  {
+    "objectID": "README_FIRST.html#target-github-pages-url",
+    "href": "README_FIRST.html#target-github-pages-url",
+    "title": "RENO project website · Quarto",
+    "section": "",
+    "text": "Recommended repository: comes-uclm/reno Expected Pages URL: https://comes-uclm.github.io/reno/"
+  },
+  {
+    "objectID": "README_FIRST.html#important-status-note",
+    "href": "README_FIRST.html#important-status-note",
+    "title": "RENO project website · Quarto",
+    "section": "",
+    "text": "Funded research project · ongoing"
+  },
+  {
+    "objectID": "team.html",
+    "href": "team.html",
+    "title": "Team",
+    "section": "",
+    "text": "Principal InvestigatorUCLM · COMES / EIIA-To / INAIA. Biaxial testing, composite mechanics and experimental characterization.\nPrincipal InvestigatorUCLM · COMES / EIIA-To / INAIA. Continuum mechanics, CFRP damage modelling, multiaxial testing and micromechanics.\nResearch teamUniversity of Sheffield · computational mechanics and damage/fracture modelling of composite structures.\nWork team / nuclear-physics collaborationIEM-CSIC · radiation/experimental physics collaboration supporting the high-energy irradiation activities.\nProject-funded research staffUCLM · COMES / INAIA. Biaxial fixture development, DIC and mechanical testing; associated with the project line since October 2025."
+  },
+  {
+    "objectID": "team.html#affiliated-institutions",
+    "href": "team.html#affiliated-institutions",
+    "title": "Team",
+    "section": "Affiliated institutions",
+    "text": "Affiliated institutions"
+  },
+  {
+    "objectID": "VALIDATION_v0.3.html",
+    "href": "VALIDATION_v0.3.html",
+    "title": "Validation v0.3",
+    "section": "",
+    "text": "Validation v0.3\nValidated in the build environment: - _quarto.yml parses as valid YAML. - all .qmd front matter parses as YAML. - all .qmd files parse successfully with Pandoc. - all local &lt;img src=\"...\"&gt; references resolve to existing files.\nQuarto itself is not installed in the build container, so the final quarto preview should be run locally using PREVIEW_WINDOWS.bat."
+  }
+]

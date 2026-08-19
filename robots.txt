@@ -1,1 +1,1 @@
-Sitemap: https://comes-uclm.github.io/cora/sitemap.xml
+Sitemap: https://comes-uclm.github.io/reno/sitemap.xml

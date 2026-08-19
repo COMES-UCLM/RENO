@@ -1,6 +1,6 @@
 :root {
   --ink:#17212b; --muted:#60707c; --paper:#fbfcfd; --line:#dde5ea;
-  --accent:#176f7a; --accent2:#3998a3; --accent-soft:#e9f6f6; --dark:#1d2831;
+  --accent:#9a5a23; --accent2:#c3873f; --accent-soft:#fbf1e6; --dark:#1d2831;
   --shadow:0 16px 42px rgba(23,33,43,.09);
 }
 html{scroll-behavior:smooth} body{color:var(--ink);line-height:1.65;background:radial-gradient(circle at 92% 5%,color-mix(in srgb,var(--accent) 10%,transparent),transparent 28rem),linear-gradient(180deg,#f3f6f7 0,var(--paper) 25rem,#fff 65rem)}

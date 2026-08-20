@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>Work packages – RENO · COMES-UCLM</title>
+<title>Work packages – CORA · COMES-UCLM</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -36,6 +36,7 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-search/fuse.min.js"></script>
 <script src="site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="./">
+<link href="./assets/logos/favicon.png" rel="icon" type="image/png">
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
@@ -77,10 +78,10 @@ ul.task-list li input[type="checkbox"] {
 
 
 <link rel="stylesheet" href="styles.css">
-<meta property="og:title" content="Work packages – RENO · COMES-UCLM">
-<meta property="og:description" content="Shear-driven NOn-linear REsponse of composites considering biaxial loads and ionizing radiation effects">
-<meta property="og:image" content="https://comes-uclm.github.io/reno/assets/photos/dic-biaxial.jpg">
-<meta property="og:site_name" content="RENO · COMES-UCLM">
+<meta property="og:title" content="Work packages – CORA · COMES-UCLM">
+<meta property="og:description" content="Study of the shear response in laminated structures made of composite material">
+<meta property="og:image" content="https://comes-uclm.github.io/cora/assets/photos/dic-biaxial.jpg">
+<meta property="og:site_name" content="CORA · COMES-UCLM">
 <meta property="og:image:alt" content="DIC biaxial test">
 </head>
 
@@ -91,8 +92,12 @@ ul.task-list li input[type="checkbox"] {
     <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
+    <a href="./index.html" class="navbar-brand navbar-brand-logo">
+    <img src="./assets/logos/project-symbol.png" alt="" class="navbar-logo light-content">
+    <img src="./assets/logos/project-symbol.png" alt="" class="navbar-logo dark-content">
+    </a>
     <a class="navbar-brand" href="./index.html">
-    <span class="navbar-title">RENO · COMES-UCLM</span>
+    <span class="navbar-title">CORA · COMES-UCLM</span>
     </a>
   </div>
             <div id="quarto-search" class="" title="Search"></div>
@@ -177,12 +182,7 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<p class="section-intro">Work structure defined in the scientific project memorandum.</p>
-<div class="wp-grid">
-<div class="wp-card"><span class="tag">WP1</span><h3 class="anchored">Biaxial testing with cruciform specimens</h3><p>TC test for pure shear properties; fixture for uniaxial machines; TT/CC tests for biaxial stiffness; CC test for stability of bi-compressed panels.</p></div>
-<div class="wp-card"><span class="tag">WP2</span><h3 class="anchored">Ionising radiation effects on CFRP</h3><p>Preparation and irradiation of coupons with heavy-ion beams, micro/macro damage observation, residual stiffness and strength of irradiated specimens.</p></div>
-<div class="wp-card"><span class="tag">WP3</span><h3 class="anchored">Micromechanical models</h3><p>RVE generation and parametric studies, coupled RVEs for fibre scissoring and XFEM-based analysis of crack initiation, propagation and residual stiffness.</p></div>
-</div>
+<p class="section-intro">Work structure defined in the scientific project memorandum.</p><div class="wp-grid"><div class="wp-card"><span class="tag">WP1</span><h3 class="anchored">Experimental characterization</h3><p>TC fixture for uniaxial machines; repeatability in multiple facilities; standardized shear campaigns; quantitative comparison between TC and standard methods.</p></div><div class="wp-card"><span class="tag">WP2</span><h3 class="anchored">Numerical simulation</h3><p>Mesoscale progressive-damage modelling and micromechanical RVEs with cohesive interfaces, matrix non-linearity and XFEM crack evolution.</p></div><div class="wp-card"><span class="tag">WP3</span><h3 class="anchored">Standardization process</h3><p>Validation of UNE Specification 0074:2023 and development of the associated normative document toward full standardization.</p></div></div>
 <section id="methods-and-tools" class="level2">
 <h2 class="anchored" data-anchor-id="methods-and-tools">Methods and tools</h2>
 <div class="media-row"><div class="media-image"><img src="assets/photos/dic-biaxial.jpg" alt="DIC biaxial test"></div><div><h3 class="anchored">Experimental mechanics</h3><p>Quasi-static tests, cruciform specimens, strain gauges and Digital Image Correlation for full-field displacement and strain measurement.</p></div></div><div class="media-row reverse"><div class="media-image"><img src="assets/photos/rve-damage.jpg" alt="RVE numerical model"></div><div><h3 class="anchored">Numerical modelling</h3><p>ABAQUS/FEM, mesoscale progressive-damage models, micromechanics, homogenization, cohesive interfaces and XFEM.</p></div></div>
@@ -288,7 +288,7 @@ document.addEventListener('DOMContentLoaded', function(){
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp("https:\/\/comes-uclm\.github\.io\/reno\/");
+        var filterRegex = new RegExp("https:\/\/comes-uclm\.github\.io\/cora\/");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }

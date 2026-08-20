@@ -25,49 +25,49 @@
     "href": "results.html",
     "title": "Results & publications",
     "section": "",
-    "text": "Scientific, standardisation and technology-transfer outputs obtained within the CORA research line. Several results are shared with RENO and BISHEAR; they are included when they directly contribute to CORA objectives on shear characterisation, test comparison, accessibility and standardisation."
+    "text": "Scientific and technological outputs obtained within the RENO research line. Several results are shared with the closely connected CORA and BISHEAR projects; they are presented here when they directly support RENO objectives in biaxial testing, shear-driven non-linearity, stability, micromechanics or radiation-related applications."
   },
   {
     "objectID": "results.html#key-publications",
     "href": "results.html#key-publications",
     "title": "Results & publications",
     "section": "Key publications",
-    "text": "Key publications\n\nJournal article · 2026Comparison of the in-plane shear response of a FRP obtained by biaxial tension-compression test and standard methodsM.C. Serna Moreno · S. Horta Muñoz · J. García-DelgadoComposites Science and Technology 276 (2026) 111519Open publication →\n\nInverse identification · 2026Full-field elastic solution reconstruction of mechanical tests using a physics-based inverse methodJ.A. Sanz-Herrera · M.C. Serna Moreno · S. Horta Muñoz · R. ChamorroComposite Structures 387 (2026) 120278Open Scopus record →\n\nStandardisation · 2025Recommended methodology in Specification UNE 0074:2023 to determine shear properties by means of the biaxial tension-compression test with a cruciform specimenM.C. Serna Moreno · S. Horta Muñoz · J.J. López CelaRevista de Materiales Compuestos (2025)Open publication →\n\nBiaxial stability · 2026Buckling analysis of laminates subjected to biaxial loads using cruciform specimensM.C. Serna Moreno · S. Horta MuñozMateriales Compuestos 9 (2026)Open publication →"
+    "text": "Key publications\n\nJournal article · 2026Comparison of the in-plane shear response of a FRP obtained by biaxial tension-compression test and standard methodsM.C. Serna Moreno · S. Horta Muñoz · J. García-DelgadoComposites Science and Technology 276 (2026) 111519Open publication →\n\nJournal article · 2026Buckling analysis of laminates subjected to biaxial loads using cruciform specimensM.C. Serna Moreno · S. Horta MuñozMateriales Compuestos 9 (2026)Open publication →\n\nMicromechanics · ECCM22Effect of Relative Fiber Angles and Distances in Microscale Modelling of Crack Initiation and Propagation under Transverse and Shear LoadingS. Horta Muñoz · M.C. Serna MorenoECCM22 contribution · Oslo, 2026Open publication / record →\n\nParticle-detector applications · 2024First test of energy response of the micro-vertex detection system for the WASA-FRS ExperimentsS. Escrig et al. · including C. Rappold, S. Horta Muñoz and M.C. Serna MorenoNuclear Instruments and Methods in Physics Research A 1064 (2024) 169392Open Scopus record →\n\nJournal article · 2024Experimental evaluation of the use of cruciform specimens for biaxial stability analysisM.C. Serna Moreno · S. Horta MuñozComposites Part B: Engineering 286 (2024) 111764Open publication →\n\nPure shear · 2024Analysis of the pure shear stress-strain state obtained by biaxial tension-compression testS. Horta Muñoz · M.C. Serna MorenoMateriales Compuestos 8 (2024)Open publication →"
   },
   {
-    "objectID": "results.html#une-00742023-highlighted-standardisation-result",
-    "href": "results.html#une-00742023-highlighted-standardisation-result",
+    "objectID": "results.html#biaxial-stability",
+    "href": "results.html#biaxial-stability",
     "title": "Results & publications",
-    "section": "UNE 0074:2023 · highlighted standardisation result",
-    "text": "UNE 0074:2023 · highlighted standardisation result\nStandardisationUNE 0074:2023The specification defines the shear test method based on biaxial tension–compression loading of cruciform specimens. CORA uses this pre-standard as a technical starting point for validation, comparison with established shear methods and further development toward complete standardisation.Read the paper describing the recommended methodology →Official UNE record →"
+    "section": "Biaxial stability",
+    "text": "Biaxial stability\nOut-of-plane displacement field associated with biaxial instability. Source: Serna Moreno & Horta Muñoz, Composites Part B: Engineering 286 (2024) 111764.Full-field observation of bucklingDigital Image Correlation makes it possible to identify the critical response and the spatial buckling mode of the biaxially loaded region, supporting the use of cruciform specimens for stability analysis."
   },
   {
-    "objectID": "results.html#infrastructure-and-transferable-results",
-    "href": "results.html#infrastructure-and-transferable-results",
+    "objectID": "results.html#experimental-progress",
+    "href": "results.html#experimental-progress",
     "title": "Results & publications",
-    "section": "Infrastructure and transferable results",
-    "text": "Infrastructure and transferable results\nNew four-actuator biaxial testing capabilityCORA enabled the acquisition of the new Servosis biaxial testing machine with four synchronized actuators and four independent load cells, strengthening the experimental capacity available at INAIA/UCLM.\nTechnology transferUtility model application U202532647Title: Device for performing biaxial tension-compression tests on a uniaxial machine.Applicant: Universidad de Castilla-La Mancha.Inventors: María del Carmen Serna Moreno, Sergio Horta Muñoz, Ayman Berrem Khalid and Claudia Llario Alegre.Filing/receipt date: 30 December 2025. The application is currently under examination and is not presented as a granted right."
+    "section": "Experimental progress",
+    "text": "Experimental progress\nFrom irradiation to residual mechanical responseSpecimen irradiation with high-energy heavy ions at GSI Darmstadt has been completed, followed by shear-test campaigns on irradiated and pristine CFRP coupons. Current analyses connect these experiments with microscale modelling and residual-property assessment."
   },
   {
     "objectID": "project.html",
     "href": "project.html",
     "title": "Project",
     "section": "",
-    "text": "The shear strength of FRPs remains one of the most difficult design properties to determine consistently. CORA advances a test methodology developed in COMMUL/BISHEAR and formalized in UNE 0074:2023, using a biaxial tension–compression (TC) test on symmetric ±45° cruciform laminates.\nThe project seeks to establish repeatability, compare the TC response with common standards, understand the mechanisms behind non-linear shear response and continue the path toward full standardization."
+    "text": "RENO addresses a central difficulty in the structural use of CFRPs: the apparent response can become strongly non-linear when it is governed by in-plane shear. Matrix plasticity and damage, fibre reorientation and multiaxial loading interact, while advanced aerospace applications may add degradation by ionising radiation.\nThe project combines biaxial experiments, Digital Image Correlation, standard shear testing and micromechanical modelling to determine not only peak properties but also the evolution of stiffness, damage and residual load-bearing capacity."
   },
   {
     "objectID": "project.html#research-challenge",
     "href": "project.html#research-challenge",
     "title": "Project",
     "section": "",
-    "text": "The shear strength of FRPs remains one of the most difficult design properties to determine consistently. CORA advances a test methodology developed in COMMUL/BISHEAR and formalized in UNE 0074:2023, using a biaxial tension–compression (TC) test on symmetric ±45° cruciform laminates.\nThe project seeks to establish repeatability, compare the TC response with common standards, understand the mechanisms behind non-linear shear response and continue the path toward full standardization."
+    "text": "RENO addresses a central difficulty in the structural use of CFRPs: the apparent response can become strongly non-linear when it is governed by in-plane shear. Matrix plasticity and damage, fibre reorientation and multiaxial loading interact, while advanced aerospace applications may add degradation by ionising radiation.\nThe project combines biaxial experiments, Digital Image Correlation, standard shear testing and micromechanical modelling to determine not only peak properties but also the evolution of stiffness, damage and residual load-bearing capacity."
   },
   {
     "objectID": "project.html#main-objectives",
     "href": "project.html#main-objectives",
     "title": "Project",
     "section": "Main objectives",
-    "text": "Main objectives\nAccessibility & repeatabilityDevelop a fixture for TC tests in uniaxial machines and verify repeatability across different testing systems.Comparison with standardsContrast TC results against ±45° tension, Iosipescu and V-notched rail shear methods, with particular emphasis on large-strain response and shear strength.Numerical interpretationUse progressive damage and micro-scale models to connect apparent response, microdamage, matrix plasticity and fibre reorientation.StandardizationValidate UNE 0074:2023 and generate the technical basis required to progress toward a complete standard."
+    "text": "Main objectives\n\nPure shear characterizationAdvance the TC test with cruciform specimens, compare it against standardized shear methods and make the methodology more accessible.\nBiaxial response & stabilityUnderstand non-linear effects in tensile–tensile and compression–compression tests and assess cruciform specimens for biaxial buckling studies.\nRadiation & damageQuantify how high-energy ionising radiation modifies CFRP stiffness, strength and the shear-driven non-linear response.\nMicromechanicsUse coupled RVEs, cohesive interfaces and XFEM to connect crack initiation/propagation with apparent stiffness degradation."
   },
   {
     "objectID": "project.html#research-continuity",
@@ -81,21 +81,21 @@
     "href": "impact.html",
     "title": "Funding & impact",
     "section": "",
-    "text": "Regional research project supported by the Junta de Comunidades de Castilla-La Mancha / INNOCAM and co-funded by the European Regional Development Fund (ERDF/FEDER)."
+    "text": "Project PID2022-137387OB-I00 funded under the 2022 Knowledge Generation Projects programme. Funding information and acknowledgements use MICIU/AEI and ERDF/FEDER as applicable to project outputs."
   },
   {
     "objectID": "impact.html#funding-bodies-call",
     "href": "impact.html#funding-bodies-call",
     "title": "Funding & impact",
     "section": "",
-    "text": "Regional research project supported by the Junta de Comunidades de Castilla-La Mancha / INNOCAM and co-funded by the European Regional Development Fund (ERDF/FEDER)."
+    "text": "Project PID2022-137387OB-I00 funded under the 2022 Knowledge Generation Projects programme. Funding information and acknowledgements use MICIU/AEI and ERDF/FEDER as applicable to project outputs."
   },
   {
     "objectID": "impact.html#expected-impact",
     "href": "impact.html#expected-impact",
     "title": "Funding & impact",
     "section": "Expected impact",
-    "text": "Expected impact\nBetter design dataA more trustworthy non-linear pure-shear curve and shear strength improve analytical and finite-element predictions.StandardizationExperimental evidence supports the validation and evolution of UNE 0074:2023 and its broader adoption.Accessible testingThe uniaxial-machine fixture lowers an important equipment barrier to biaxial TC testing.Regional capabilityNew biaxial infrastructure at INAIA strengthens testing, training and collaboration capacity in Castilla-La Mancha.\nFrom testing to designThe common thread is to reduce experimental uncertainty and turn it into more reliable properties for design, predictive simulation, standardization and transfer."
+    "text": "Expected impact\nScientificReliable shear properties, better interpretation of biaxial tests and new damage-informed micromechanical models.IndustrialTesting methodologies and transferable fixtures intended to make high-quality biaxial characterization accessible to more laboratories.Aerospace & sustainabilityMore realistic allowables can reduce unnecessary overdesign; radiation-damage knowledge supports reusable and damage-tolerant composite structures.\nFrom testing to designThe common thread is to reduce experimental uncertainty and turn it into more reliable properties for design, predictive simulation, standardization and transfer."
   },
   {
     "objectID": "impact.html#institutions",
@@ -123,63 +123,63 @@
     "href": "es/results.html",
     "title": "Resultados y publicaciones",
     "section": "",
-    "text": "Resultados científicos, de normalización y de transferencia obtenidos dentro de la línea de CORA. Varios resultados son compartidos con RENO y BISHEAR; se incluyen cuando contribuyen directamente a los objetivos de CORA sobre caracterización a cortadura, comparación de ensayos, accesibilidad y normalización."
+    "text": "Resultados científicos y tecnológicos obtenidos dentro de la línea de RENO. Varios resultados son compartidos con los proyectos estrechamente relacionados CORA y BISHEAR; se muestran aquí cuando apoyan directamente los objetivos de RENO en ensayos biaxiales, no linealidad gobernada por cortadura, estabilidad, micromecánica o aplicaciones sometidas a radiación."
   },
   {
     "objectID": "es/results.html#publicaciones-principales",
     "href": "es/results.html#publicaciones-principales",
     "title": "Resultados y publicaciones",
     "section": "Publicaciones principales",
-    "text": "Publicaciones principales\n\nArtículo científico · 2026Comparison of the in-plane shear response of a FRP obtained by biaxial tension-compression test and standard methodsM.C. Serna Moreno · S. Horta Muñoz · J. García-DelgadoComposites Science and Technology 276 (2026) 111519Abrir publicación →\n\nIdentificación inversa · 2026Full-field elastic solution reconstruction of mechanical tests using a physics-based inverse methodJ.A. Sanz-Herrera · M.C. Serna Moreno · S. Horta Muñoz · R. ChamorroComposite Structures 387 (2026) 120278Abrir registro en Scopus →\n\nNormalización · 2025Recommended methodology in Specification UNE 0074:2023 to determine shear properties by means of the biaxial tension-compression test with a cruciform specimenM.C. Serna Moreno · S. Horta Muñoz · J.J. López CelaRevista de Materiales Compuestos (2025)Abrir publicación →\n\nEstabilidad biaxial · 2026Buckling analysis of laminates subjected to biaxial loads using cruciform specimensM.C. Serna Moreno · S. Horta MuñozMateriales Compuestos 9 (2026)Abrir publicación →"
+    "text": "Publicaciones principales\n\nArtículo científico · 2026Comparison of the in-plane shear response of a FRP obtained by biaxial tension-compression test and standard methodsM.C. Serna Moreno · S. Horta Muñoz · J. García-DelgadoComposites Science and Technology 276 (2026) 111519Abrir publicación →\n\nArtículo científico · 2026Buckling analysis of laminates subjected to biaxial loads using cruciform specimensM.C. Serna Moreno · S. Horta MuñozMateriales Compuestos 9 (2026)Abrir publicación →\n\nMicromecánica · ECCM22Effect of Relative Fiber Angles and Distances in Microscale Modelling of Crack Initiation and Propagation under Transverse and Shear LoadingS. Horta Muñoz · M.C. Serna MorenoComunicación ECCM22 · Oslo, 2026Abrir publicación / registro →\n\nAplicaciones en detectores · 2024First test of energy response of the micro-vertex detection system for the WASA-FRS ExperimentsS. Escrig et al. · incluyendo C. Rappold, S. Horta Muñoz y M.C. Serna MorenoNuclear Instruments and Methods in Physics Research A 1064 (2024) 169392Abrir registro en Scopus →\n\nArtículo científico · 2024Experimental evaluation of the use of cruciform specimens for biaxial stability analysisM.C. Serna Moreno · S. Horta MuñozComposites Part B: Engineering 286 (2024) 111764Abrir publicación →\n\nCortadura pura · 2024Analysis of the pure shear stress-strain state obtained by biaxial tension-compression testS. Horta Muñoz · M.C. Serna MorenoMateriales Compuestos 8 (2024)Abrir publicación →"
   },
   {
-    "objectID": "es/results.html#une-00742023-resultado-destacado-de-normalización",
-    "href": "es/results.html#une-00742023-resultado-destacado-de-normalización",
+    "objectID": "es/results.html#estabilidad-biaxial",
+    "href": "es/results.html#estabilidad-biaxial",
     "title": "Resultados y publicaciones",
-    "section": "UNE 0074:2023 · resultado destacado de normalización",
-    "text": "UNE 0074:2023 · resultado destacado de normalización\nNormalizaciónUNE 0074:2023La especificación define el método de ensayo de cortadura basado en carga biaxial tracción–compresión sobre probetas cruciformes. CORA toma este pre-estándar como punto de partida técnico para su validación, la comparación con métodos de cortadura consolidados y el desarrollo posterior hacia una normalización completa.Artículo sobre la metodología recomendada →Registro oficial de UNE →"
+    "section": "Estabilidad biaxial",
+    "text": "Estabilidad biaxial\nCampo de desplazamiento fuera del plano asociado a la inestabilidad biaxial. Fuente: Serna Moreno y Horta Muñoz, Composites Part B: Engineering 286 (2024) 111764.Observación de campo completo del pandeoLa Correlación Digital de Imágenes permite identificar la respuesta crítica y el modo espacial de pandeo de la región cargada biaxialmente, apoyando el uso de probetas cruciformes para el análisis de estabilidad."
   },
   {
-    "objectID": "es/results.html#infraestructura-y-resultados-transferibles",
-    "href": "es/results.html#infraestructura-y-resultados-transferibles",
+    "objectID": "es/results.html#avance-experimental",
+    "href": "es/results.html#avance-experimental",
     "title": "Resultados y publicaciones",
-    "section": "Infraestructura y resultados transferibles",
-    "text": "Infraestructura y resultados transferibles\nNueva capacidad de ensayo biaxial con cuatro actuadoresCORA permitió adquirir la nueva máquina de ensayos biaxial Servosis con cuatro actuadores sincronizados y cuatro células de carga independientes, reforzando la capacidad experimental disponible en INAIA/UCLM.\nTransferenciaSolicitud de modelo de utilidad U202532647Título: Dispositivo para realizar ensayos biaxiales de tracción-compresión en una máquina uniaxial.Solicitante: Universidad de Castilla-La Mancha.Inventores: María del Carmen Serna Moreno, Sergio Horta Muñoz, Ayman Berrem Khalid y Claudia Llario Alegre.Fecha de recepción: 30 de diciembre de 2025. La solicitud se encuentra en tramitación y no se presenta como un derecho concedido."
+    "section": "Avance experimental",
+    "text": "Avance experimental\nDe la irradiación a la respuesta mecánica residualSe ha completado la irradiación de probetas con iones pesados de alta energía en GSI Darmstadt, seguida de campañas de ensayos de cortadura sobre CFRP irradiado y de referencia. Los análisis actuales conectan estos ensayos con el modelado a microescala y la evaluación de propiedades residuales."
   },
   {
     "objectID": "es/index.html",
     "href": "es/index.html",
-    "title": "CORA",
+    "title": "RENO",
     "section": "",
-    "text": "COMES · UCLM · INAIACORA se centra en la determinación fiable de la respuesta a cortadura pura en el plano de laminados FRP de pequeño espesor, combinando el ensayo biaxial tracción–compresión, métodos normalizados, medidas de campo completo y modelado numérico multiescala.Proyecto regional de investigación financiado · en ejecuciónConocer el proyectoResultados"
+    "text": "COMES · UCLM · INAIARENO estudia cómo la no linealidad gobernada por la cortadura, el daño y la reorientación de fibras condicionan la respuesta mecánica de laminados CFRP ante cargas biaxiales, y cómo la radiación ionizante puede modificar sus prestaciones residuales.Proyecto de investigación financiado · en ejecuciónConocer el proyectoResultados"
   },
   {
-    "objectID": "es/index.html#del-método-de-ensayo-a-una-capacidad-transferible",
-    "href": "es/index.html#del-método-de-ensayo-a-una-capacidad-transferible",
-    "title": "CORA",
-    "section": "Del método de ensayo a una capacidad transferible",
-    "text": "Del método de ensayo a una capacidad transferible\nCORA combina una comparación experimental rigurosa de métodos de cortadura con interpretación numérica, normalización y nuevo equipamiento. El objetivo no es solo publicar resultados, sino dejar un procedimiento repetible, un dispositivo transferible y una infraestructura biaxial reforzada."
+    "objectID": "es/index.html#tres-escalas-conectadas",
+    "href": "es/index.html#tres-escalas-conectadas",
+    "title": "RENO",
+    "section": "Tres escalas conectadas",
+    "text": "Tres escalas conectadas\nRENO conecta la escala probeta/laminado de los ensayos biaxiales, la microescala de fisuración de matriz e interacción fibra–matriz y la escala de aplicación, donde las propiedades residuales y la exposición a radiación influyen en el diseño ligero y durable."
   },
   {
     "objectID": "es/index.html#entidades-e-infraestructura",
     "href": "es/index.html#entidades-e-infraestructura",
-    "title": "CORA",
+    "title": "RENO",
     "section": "Entidades e infraestructura",
     "text": "Entidades e infraestructura"
   },
   {
     "objectID": "es/index.html#financiación",
     "href": "es/index.html#financiación",
-    "title": "CORA",
+    "title": "RENO",
     "section": "Financiación",
-    "text": "Financiación\n\n\n\n\n\nProyecto regional apoyado por la Junta de Comunidades de Castilla-La Mancha / INNOCAM y cofinanciado por el Fondo Europeo de Desarrollo Regional (FEDER)."
+    "text": "Financiación\n\n\n\n\n\nProyecto PID2022-137387OB-I00 financiado en la convocatoria 2022 de Proyectos de Generación de Conocimiento. En los resultados del proyecto se emplean los reconocimientos MICIU/AEI y FEDER según corresponda."
   },
   {
     "objectID": "es/index.html#resultados-destacados",
     "href": "es/index.html#resultados-destacados",
-    "title": "CORA",
+    "title": "RENO",
     "section": "Resultados destacados",
-    "text": "Resultados destacados\n\nResultado científicoComparison of the in-plane shear response of a FRP obtained by biaxial tension-compression test and standard methodsM.C. Serna Moreno · S. Horta Muñoz · J. García-DelgadoComposites Science and Technology 276 (2026) 111519Abrir publicación / registro →\nResultado científicoRecommended methodology in Specification UNE 0074:2023 to determine shear properties by means of the biaxial tension-compression test with a cruciform specimenM.C. Serna Moreno · S. Horta Muñoz · J.J. López CelaRevista de Materiales Compuestos (2025)Abrir publicación / registro →\nResultado científicoBuckling analysis of laminates subjected to biaxial loads using cruciform specimensM.C. Serna Moreno · S. Horta MuñozMateriales Compuestos 9 (2026), MATCOMP25 communicationsAbrir publicación / registro →"
+    "text": "Resultados destacados\n\nResultado científicoExperimental evaluation of the use of cruciform specimens for biaxial stability analysisM.C. Serna Moreno · S. Horta MuñozComposites Part B: Engineering 286 (2024) 111764Abrir publicación / registro →\nResultado científicoComparison of the in-plane shear response of a FRP obtained by biaxial tension-compression test and standard methodsM.C. Serna Moreno · S. Horta Muñoz · J. García-DelgadoComposites Science and Technology 276 (2026) 111519Abrir publicación / registro →\nResultado científicoEffect of Relative Fiber Angles and Distances in Microscale Modelling of Crack Initiation and Propagation under Transverse and Shear LoadingS. Horta Muñoz · M.C. Serna MorenoMateriales Compuestos · online first / comunicación ECCM22Abrir publicación / registro →"
   },
   {
     "objectID": "es/dissemination.html",
@@ -193,35 +193,14 @@
     "href": "es/dissemination.html#transferencia-tecnológica",
     "title": "Difusión y transferencia",
     "section": "Transferencia tecnológica",
-    "text": "Transferencia tecnológica\nSolicitud de modelo de utilidadDispositivo para realizar ensayos biaxiales de tracción-compresión en una máquina uniaxialSolicitud nacional de modelo de utilidad U202532647, recibida el 30 de diciembre de 2025. Solicitante: Universidad de Castilla-La Mancha. Inventores: María del Carmen Serna Moreno, Sergio Horta Muñoz, Ayman Berrem Khalid y Claudia Llario Alegre. La solicitud se encuentra en tramitación."
-  },
-  {
-    "objectID": "es/dissemination.html#normalización",
-    "href": "es/dissemination.html#normalización",
-    "title": "Difusión y transferencia",
-    "section": "Normalización",
-    "text": "Normalización\nCORA continúa la línea iniciada con la UNE 0074:2023 y aporta validación experimental y desarrollo técnico para avanzar hacia una norma completa. La metodología recomendada y su base técnica se resumen en la publicación asociada."
+    "text": "Transferencia tecnológica\nDispositivo biaxial para máquina uniaxialEl desarrollo del dispositivo constituye una de las principales vías de transferencia: busca ampliar el acceso al ensayo TC sin requerir una máquina biaxial dedicada. La solicitud nacional de modelo de utilidad U202532647 está en evaluación."
   },
   {
     "objectID": "CHANGELOG_v0.5.html",
     "href": "CHANGELOG_v0.5.html",
     "title": "Changelog v0.5",
     "section": "",
-    "text": "Changelog v0.5\n\nReplaced COMES logos with the new 2026 identity, using English and Spanish variants.\nAdded the full CORA project logo prominently on the home page.\nAdded the CORA symbol to the navigation bar and as the browser-tab favicon.\nCorrected several untranslated labels on the Spanish pages."
-  },
-  {
-    "objectID": "CHANGELOG_v0.2.html",
-    "href": "CHANGELOG_v0.2.html",
-    "title": "v0.2 fixes",
-    "section": "",
-    "text": "v0.2 fixes\n\nRemoved unsupported attributes: from navbar items in _quarto.yml; language styling remains handled by the existing JavaScript helper.\nWrapped all custom HTML in explicit raw HTML blocks so nested cards, logos and project hero sections render as HTML rather than code.\nSpanish version retained; English remains the main language."
-  },
-  {
-    "objectID": "CHANGELOG_v0.3.html",
-    "href": "CHANGELOG_v0.3.html",
-    "title": "v0.3 updates",
-    "section": "",
-    "text": "v0.3 updates\n\nCorrected event links for MATCOMP25, Science for Industry (S4i), TransformaCLM 2025 and ECCM22.\nAdded the 2026 Composite Structures paper on full-field elastic solution reconstruction.\nReinforced UNE 0074:2023 as a highlighted standardisation result and linked the dedicated publication.\nAdded utility-model application U202532647, including title, filing date, applicant and inventors.\nAdded the application confirmation image supplied by the user.\nUpdated both English and Spanish pages."
+    "text": "Changelog v0.5\n\nReplaced COMES logos with the new 2026 identity, using English and Spanish variants.\nAdded the full RENO project logo prominently on the home page.\nAdded the RENO symbol to the navigation bar and as the browser-tab favicon.\nAdded the 2024 full-field biaxial buckling-mode image with a short citation to Composites Part B 286 (2024) 111764.\nCorrected several untranslated labels on the Spanish pages."
   },
   {
     "objectID": "dissemination.html",
@@ -235,35 +214,28 @@
     "href": "dissemination.html#technology-transfer",
     "title": "Dissemination & transfer",
     "section": "Technology transfer",
-    "text": "Technology transfer\nUtility model applicationDevice for performing biaxial tension-compression tests on a uniaxial machineNational utility-model application U202532647, received on 30 December 2025. Applicant: Universidad de Castilla-La Mancha. Inventors: María del Carmen Serna Moreno, Sergio Horta Muñoz, Ayman Berrem Khalid and Claudia Llario Alegre. The application is under examination."
-  },
-  {
-    "objectID": "dissemination.html#standardization",
-    "href": "dissemination.html#standardization",
-    "title": "Dissemination & transfer",
-    "section": "Standardization",
-    "text": "Standardization\nCORA continues the line initiated with UNE 0074:2023 and provides experimental validation and technical development toward a complete standard. The recommended methodology and its technical basis are summarised in the associated publication."
+    "text": "Technology transfer\nBiaxial fixture for a uniaxial testing machineThe fixture is one of the main transfer routes: it aims to broaden access to the TC test without requiring a dedicated biaxial machine. National utility-model application U202532647 is under examination."
   },
   {
     "objectID": "es/impact.html",
     "href": "es/impact.html",
     "title": "Financiación e impacto",
     "section": "",
-    "text": "Proyecto regional apoyado por la Junta de Comunidades de Castilla-La Mancha / INNOCAM y cofinanciado por el Fondo Europeo de Desarrollo Regional (FEDER)."
+    "text": "Proyecto PID2022-137387OB-I00 financiado en la convocatoria 2022 de Proyectos de Generación de Conocimiento. En los resultados del proyecto se emplean los reconocimientos MICIU/AEI y FEDER según corresponda."
   },
   {
     "objectID": "es/impact.html#entidades-financiadoras-convocatoria",
     "href": "es/impact.html#entidades-financiadoras-convocatoria",
     "title": "Financiación e impacto",
     "section": "",
-    "text": "Proyecto regional apoyado por la Junta de Comunidades de Castilla-La Mancha / INNOCAM y cofinanciado por el Fondo Europeo de Desarrollo Regional (FEDER)."
+    "text": "Proyecto PID2022-137387OB-I00 financiado en la convocatoria 2022 de Proyectos de Generación de Conocimiento. En los resultados del proyecto se emplean los reconocimientos MICIU/AEI y FEDER según corresponda."
   },
   {
     "objectID": "es/impact.html#impacto-esperado",
     "href": "es/impact.html#impacto-esperado",
     "title": "Financiación e impacto",
     "section": "Impacto esperado",
-    "text": "Impacto esperado\nMejores datos de diseñoUna curva no lineal a cortadura pura y una resistencia más fiables mejoran las predicciones analíticas y por elementos finitos.NormalizaciónLa evidencia experimental apoya la validación y evolución de la UNE 0074:2023 y su adopción más amplia.Ensayo accesibleEl dispositivo para máquina uniaxial reduce una importante barrera de equipamiento para el ensayo TC.Capacidad regionalLa nueva infraestructura biaxial en INAIA refuerza las capacidades de ensayo, formación y colaboración en Castilla-La Mancha.\nDel ensayo al diseñoEl hilo común de la línea es reducir incertidumbre experimental y convertirla en propiedades más fiables para diseño, simulación predictiva, normalización y transferencia."
+    "text": "Impacto esperado\nCientíficoPropiedades a cortadura fiables, mejor interpretación de ensayos biaxiales y nuevos modelos micromecánicos informados por el daño.IndustrialMetodologías y utillaje transferible para hacer accesible la caracterización biaxial de alta calidad a más laboratorios.Aeroespacial y sostenibilidadAdmisibles más realistas pueden reducir el sobredimensionamiento; el conocimiento del daño por radiación apoya estructuras reutilizables y tolerantes al daño.\nDel ensayo al diseñoEl hilo común de la línea es reducir incertidumbre experimental y convertirla en propiedades más fiables para diseño, simulación predictiva, normalización y transferencia."
   },
   {
     "objectID": "es/impact.html#instituciones",
@@ -277,21 +249,21 @@
     "href": "es/project.html",
     "title": "Proyecto",
     "section": "",
-    "text": "La resistencia a cortadura de los FRPs sigue siendo una de las propiedades de diseño más difíciles de determinar de forma consistente. CORA avanza en una metodología desarrollada en COMMUL/BISHEAR y formalizada en la UNE 0074:2023, basada en un ensayo biaxial tracción–compresión (TC) sobre probetas cruciformes con laminados ±45° simétricos.\nEl proyecto busca establecer su repetitividad, comparar la respuesta TC con normas habituales, comprender los mecanismos de la respuesta no lineal a cortadura y continuar el camino hacia la normalización completa."
+    "text": "RENO aborda una dificultad central en el uso estructural de CFRPs: la respuesta aparente puede hacerse fuertemente no lineal cuando está gobernada por la cortadura en el plano. Interactúan la plastificación y el daño de la matriz, la reorientación de las fibras y los estados multiaxiales, a lo que en aplicaciones aeroespaciales avanzadas puede añadirse la degradación por radiación ionizante.\nEl proyecto combina ensayos biaxiales, correlación digital de imagen, ensayos normalizados de cortadura y modelado micromecánico para determinar no solo propiedades máximas, sino también la evolución de rigidez, daño y capacidad portante residual."
   },
   {
     "objectID": "es/project.html#reto-de-investigación",
     "href": "es/project.html#reto-de-investigación",
     "title": "Proyecto",
     "section": "",
-    "text": "La resistencia a cortadura de los FRPs sigue siendo una de las propiedades de diseño más difíciles de determinar de forma consistente. CORA avanza en una metodología desarrollada en COMMUL/BISHEAR y formalizada en la UNE 0074:2023, basada en un ensayo biaxial tracción–compresión (TC) sobre probetas cruciformes con laminados ±45° simétricos.\nEl proyecto busca establecer su repetitividad, comparar la respuesta TC con normas habituales, comprender los mecanismos de la respuesta no lineal a cortadura y continuar el camino hacia la normalización completa."
+    "text": "RENO aborda una dificultad central en el uso estructural de CFRPs: la respuesta aparente puede hacerse fuertemente no lineal cuando está gobernada por la cortadura en el plano. Interactúan la plastificación y el daño de la matriz, la reorientación de las fibras y los estados multiaxiales, a lo que en aplicaciones aeroespaciales avanzadas puede añadirse la degradación por radiación ionizante.\nEl proyecto combina ensayos biaxiales, correlación digital de imagen, ensayos normalizados de cortadura y modelado micromecánico para determinar no solo propiedades máximas, sino también la evolución de rigidez, daño y capacidad portante residual."
   },
   {
     "objectID": "es/project.html#objetivos-principales",
     "href": "es/project.html#objetivos-principales",
     "title": "Proyecto",
     "section": "Objetivos principales",
-    "text": "Objetivos principales\nAccesibilidad y repetitividadDesarrollar un dispositivo para ensayos TC en máquinas uniaxiales y verificar la repetitividad en distintos sistemas de ensayo.Comparación con normasContrastar TC frente a tracción ±45°, Iosipescu y V-notched rail shear, con especial atención a grandes deformaciones y resistencia a cortadura.Interpretación numéricaUsar modelos de daño progresivo y microescala para conectar respuesta aparente, microdaño, plastificación de matriz y reorientación de fibras.NormalizaciónValidar la UNE 0074:2023 y generar la base técnica necesaria para avanzar hacia una norma completa."
+    "text": "Objetivos principales\n\nCaracterización a cortadura puraAvanzar en el ensayo TC con probetas cruciformes, compararlo con métodos normalizados y hacer la metodología más accesible.\nRespuesta biaxial y estabilidadComprender los efectos no lineales en ensayos tracción–tracción y compresión–compresión y evaluar probetas cruciformes para estudiar pandeo biaxial.\nRadiación y dañoCuantificar cómo la radiación ionizante de alta energía modifica rigidez, resistencia y respuesta no lineal gobernada por cortadura.\nMicromecánicaUsar RVEs acoplados, interfaces cohesivas y XFEM para relacionar iniciación/propagación de grietas con pérdida de rigidez aparente."
   },
   {
     "objectID": "es/project.html#contexto-y-continuidad",
@@ -305,7 +277,7 @@
     "href": "es/team.html",
     "title": "Equipo",
     "section": "",
-    "text": "Investigador/a principalUCLM · COMES / EIIA-To / INAIA. Mecánica experimental, ensayos biaxiales y caracterización de materiales compuestos.Investigador/a principalUCLM · COMES. Mecánica de medios continuos, modelado computacional y mecánica estructural.Equipo de investigaciónUCLM · COMES / EIIA-To / INAIA. Ensayos multiaxiales, daño progresivo y modelado micromecánico.Equipo de investigaciónUniversity of Sheffield · mecánica computacional, fractura y daño de estructuras de material compuesto.Investigador vinculado a la líneaUCLM · COMES / INAIA. Desarrollo de utillaje, ensayos biaxiales, DIC y actividades de transferencia tecnológica."
+    "text": "Investigador/a principalUCLM · COMES / EIIA-To / INAIA. Ensayos biaxiales, mecánica de materiales compuestos y caracterización experimental.\nInvestigador/a principalUCLM · COMES / EIIA-To / INAIA. Mecánica de medios continuos, modelado de daño en CFRP, ensayos multiaxiales y micromecánica.\nEquipo de investigaciónUniversity of Sheffield · mecánica computacional y modelado de daño/fractura en estructuras de material compuesto.\nEquipo de trabajo / colaboración en física nuclearIEM-CSIC · colaboración en física de radiaciones/experimental para las actividades de irradiación de alta energía.\nPersonal investigador con cargo a proyectoUCLM · COMES / INAIA. Desarrollo del dispositivo biaxial, DIC y ensayos mecánicos; vinculado a la línea del proyecto desde octubre de 2025."
   },
   {
     "objectID": "es/team.html#entidades-vinculadas",
@@ -352,79 +324,79 @@
   {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "CORA",
+    "title": "RENO",
     "section": "",
-    "text": "COMES · UCLM · INAIACORA focuses on reliable determination of the in-plane pure shear response of thin FRP laminates, combining biaxial tension–compression testing, standard shear methods, full-field measurements and multi-scale numerical modelling.Funded regional research project · ongoingExplore the projectResults"
+    "text": "COMES · UCLM · INAIARENO investigates how shear-driven non-linearity, damage and fibre reorientation govern the mechanical response of CFRP laminates under biaxial loading, and how ionising radiation can modify their residual performance.Funded research project · ongoingExplore the projectResults"
   },
   {
-    "objectID": "index.html#from-test-method-to-transferable-capability",
-    "href": "index.html#from-test-method-to-transferable-capability",
-    "title": "CORA",
-    "section": "From test method to transferable capability",
-    "text": "From test method to transferable capability\nCORA combines a rigorous experimental comparison of shear methods with numerical interpretation, standardization and new equipment. The objective is not only to publish results, but to leave a repeatable test procedure, transferable fixture and stronger biaxial-testing infrastructure."
+    "objectID": "index.html#three-connected-scales",
+    "href": "index.html#three-connected-scales",
+    "title": "RENO",
+    "section": "Three connected scales",
+    "text": "Three connected scales\nRENO connects the coupon/laminate scale of biaxial tests, the micro-scale of matrix cracking and fibre–matrix interaction, and the application scale where residual properties and radiation exposure influence durable lightweight design."
   },
   {
     "objectID": "index.html#institutions-and-research-infrastructure",
     "href": "index.html#institutions-and-research-infrastructure",
-    "title": "CORA",
+    "title": "RENO",
     "section": "Institutions and research infrastructure",
     "text": "Institutions and research infrastructure"
   },
   {
     "objectID": "index.html#funding",
     "href": "index.html#funding",
-    "title": "CORA",
+    "title": "RENO",
     "section": "Funding",
-    "text": "Funding\n\n\n\n\n\nRegional research project supported by the Junta de Comunidades de Castilla-La Mancha / INNOCAM and co-funded by the European Regional Development Fund (ERDF/FEDER)."
+    "text": "Funding\n\n\n\n\n\nProject PID2022-137387OB-I00 funded under the 2022 Knowledge Generation Projects programme. Funding information and acknowledgements use MICIU/AEI and ERDF/FEDER as applicable to project outputs."
   },
   {
     "objectID": "index.html#featured-outputs",
     "href": "index.html#featured-outputs",
-    "title": "CORA",
+    "title": "RENO",
     "section": "Featured outputs",
-    "text": "Featured outputs\n\nResearch outputComparison of the in-plane shear response of a FRP obtained by biaxial tension-compression test and standard methodsM.C. Serna Moreno · S. Horta Muñoz · J. García-DelgadoComposites Science and Technology 276 (2026) 111519Open publication / record →\nResearch outputRecommended methodology in Specification UNE 0074:2023 to determine shear properties by means of the biaxial tension-compression test with a cruciform specimenM.C. Serna Moreno · S. Horta Muñoz · J.J. López CelaRevista de Materiales Compuestos (2025)Open publication / record →\nResearch outputBuckling analysis of laminates subjected to biaxial loads using cruciform specimensM.C. Serna Moreno · S. Horta MuñozMateriales Compuestos 9 (2026), MATCOMP25 communicationsOpen publication / record →"
+    "text": "Featured outputs\n\nResearch outputExperimental evaluation of the use of cruciform specimens for biaxial stability analysisM.C. Serna Moreno · S. Horta MuñozComposites Part B: Engineering 286 (2024) 111764Open publication / record →\nResearch outputComparison of the in-plane shear response of a FRP obtained by biaxial tension-compression test and standard methodsM.C. Serna Moreno · S. Horta Muñoz · J. García-DelgadoComposites Science and Technology 276 (2026) 111519Open publication / record →\nResearch outputEffect of Relative Fiber Angles and Distances in Microscale Modelling of Crack Initiation and Propagation under Transverse and Shear LoadingS. Horta Muñoz · M.C. Serna MorenoMateriales Compuestos · online first / ECCM22 contributionOpen publication / record →"
   },
   {
     "objectID": "README_FIRST.html",
     "href": "README_FIRST.html",
-    "title": "CORA project website · Quarto",
+    "title": "RENO project website · Quarto",
     "section": "",
-    "text": "English is the main language and es/ contains the Spanish version.\n\n\nWindows: double-click PREVIEW_WINDOWS.bat.\nCommand line: quarto preview\n\n\n\nWindows: RENDER_WINDOWS.bat, or quarto render.\n\n\n\nRecommended repository: comes-uclm/cora Expected Pages URL: https://comes-uclm.github.io/cora/\n\n\n\nFunded regional research project · ongoing"
+    "text": "English is the main language and es/ contains the Spanish version.\n\n\nWindows: double-click PREVIEW_WINDOWS.bat.\nCommand line: quarto preview\n\n\n\nWindows: RENDER_WINDOWS.bat, or quarto render.\n\n\n\nRecommended repository: comes-uclm/reno Expected Pages URL: https://comes-uclm.github.io/reno/\n\n\n\nFunded research project · ongoing"
   },
   {
     "objectID": "README_FIRST.html#local-preview",
     "href": "README_FIRST.html#local-preview",
-    "title": "CORA project website · Quarto",
+    "title": "RENO project website · Quarto",
     "section": "",
     "text": "Windows: double-click PREVIEW_WINDOWS.bat.\nCommand line: quarto preview"
   },
   {
     "objectID": "README_FIRST.html#render",
     "href": "README_FIRST.html#render",
-    "title": "CORA project website · Quarto",
+    "title": "RENO project website · Quarto",
     "section": "",
     "text": "Windows: RENDER_WINDOWS.bat, or quarto render."
   },
   {
     "objectID": "README_FIRST.html#target-github-pages-url",
     "href": "README_FIRST.html#target-github-pages-url",
-    "title": "CORA project website · Quarto",
+    "title": "RENO project website · Quarto",
     "section": "",
-    "text": "Recommended repository: comes-uclm/cora Expected Pages URL: https://comes-uclm.github.io/cora/"
+    "text": "Recommended repository: comes-uclm/reno Expected Pages URL: https://comes-uclm.github.io/reno/"
   },
   {
     "objectID": "README_FIRST.html#important-status-note",
     "href": "README_FIRST.html#important-status-note",
-    "title": "CORA project website · Quarto",
+    "title": "RENO project website · Quarto",
     "section": "",
-    "text": "Funded regional research project · ongoing"
+    "text": "Funded research project · ongoing"
   },
   {
     "objectID": "team.html",
     "href": "team.html",
     "title": "Team",
     "section": "",
-    "text": "Principal InvestigatorUCLM · COMES / EIIA-To / INAIA. Experimental mechanics, biaxial testing and composite characterization.Principal InvestigatorUCLM · COMES. Continuum mechanics, computational modelling and structural mechanics.Research teamUCLM · COMES / EIIA-To / INAIA. Multiaxial testing, progressive damage and micromechanical modelling.Research teamUniversity of Sheffield · computational mechanics, fracture and damage of composite structures.Project line researcherUCLM · COMES / INAIA. Device development, biaxial testing, DIC and technology-transfer activities."
+    "text": "Principal InvestigatorUCLM · COMES / EIIA-To / INAIA. Biaxial testing, composite mechanics and experimental characterization.\nPrincipal InvestigatorUCLM · COMES / EIIA-To / INAIA. Continuum mechanics, CFRP damage modelling, multiaxial testing and micromechanics.\nResearch teamUniversity of Sheffield · computational mechanics and damage/fracture modelling of composite structures.\nWork team / nuclear-physics collaborationIEM-CSIC · radiation/experimental physics collaboration supporting the high-energy irradiation activities.\nProject-funded research staffUCLM · COMES / INAIA. Biaxial fixture development, DIC and mechanical testing; associated with the project line since October 2025."
   },
   {
     "objectID": "team.html#affiliated-institutions",

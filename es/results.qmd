@@ -26,6 +26,12 @@ toc: true
 </div>
 ```
 
+## Estabilidad biaxial
+
+```{=html}
+<div class="media-row reverse"><div class="media-image"><img src="../assets/photos/buckling-mode-2024.png" alt="Modo de pandeo medido fuera del plano en la región central de una probeta cruciforme."><div class="caption">Campo de desplazamiento fuera del plano asociado a la inestabilidad biaxial. Fuente: Serna Moreno y Horta Muñoz, <em>Composites Part B: Engineering</em> 286 (2024) 111764.</div></div><div><h3>Observación de campo completo del pandeo</h3><p>La Correlación Digital de Imágenes permite identificar la respuesta crítica y el modo espacial de pandeo de la región cargada biaxialmente, apoyando el uso de probetas cruciformes para el análisis de estabilidad.</p></div></div>
+```
+
 ## Avance experimental
 
 ```{=html}

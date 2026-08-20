@@ -3,9 +3,11 @@ project:
   output-dir: _site
 lang: en
 website:
+  favicon: assets/logos/favicon.png
   title: RENO · COMES-UCLM
   description: Shear-driven NOn-linear REsponse of composites considering biaxial loads and ionizing radiation effects
   navbar:
+    logo: assets/logos/project-symbol.png
     left:
     - href: index.qmd
       text: Home

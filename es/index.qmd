@@ -4,7 +4,7 @@ lang: es
 toc: false
 ---
 ```{=html}
-<section class="project-hero"><div><div class="kicker">COMES · UCLM · INAIA</div><h1>RENO</h1><h3>REspuesta NO-lineal gobernada por la cortadura en materiales compuestos considerando cargas biaxiales y el efecto de radiación ionizante</h3><p class="lead-text">RENO estudia cómo la no linealidad gobernada por la cortadura, el daño y la reorientación de fibras condicionan la respuesta mecánica de laminados CFRP ante cargas biaxiales, y cómo la radiación ionizante puede modificar sus prestaciones residuales.</p><span class="status-pill ">Proyecto de investigación financiado · en ejecución</span><div class="button-row"><a class="btn-main" href="project.html">Conocer el proyecto</a><a class="btn-light" href="results.html">Resultados</a></div></div><div class="hero-media"><img src="../assets/photos/servosis-close.jpg" alt="RENO experimental research"></div></section>
+<section class="project-hero"><div><img class="project-brand-logo" src="../assets/logos/project-logo.png" alt="Logo del proyecto RENO"><h1 class="visually-hidden">RENO</h1><div class="kicker">COMES · UCLM · INAIA</div><h3>REspuesta NO-lineal gobernada por la cortadura en materiales compuestos considerando cargas biaxiales y el efecto de radiación ionizante</h3><p class="lead-text">RENO estudia cómo la no linealidad gobernada por la cortadura, el daño y la reorientación de fibras condicionan la respuesta mecánica de laminados CFRP ante cargas biaxiales, y cómo la radiación ionizante puede modificar sus prestaciones residuales.</p><span class="status-pill ">Proyecto de investigación financiado · en ejecución</span><div class="button-row"><a class="btn-main" href="project.html">Conocer el proyecto</a><a class="btn-light" href="results.html">Resultados</a></div></div><div class="hero-media"><img src="../assets/photos/servosis-close.jpg" alt="RENO experimental research"></div></section>
 ```
 ```{=html}
 <div class="fact-grid"><div class="fact"><strong>Referencia</strong>PID2022-137387OB-I00</div><div class="fact"><strong>Periodo</strong>31 dic 2023 – 31 dic 2026</div><div class="fact"><strong>IPs</strong>María del Carmen Serna Moreno · Sergio Horta Muñoz</div></div>
@@ -19,7 +19,7 @@ RENO conecta la **escala probeta/laminado** de los ensayos biaxiales, la **micro
 <a class="logo-box" href="https://www.uclm.es/" target="_blank" rel="noopener"><img src="../assets/logos/uclm.png" alt="uclm logo"></a>
 <a class="logo-box" href="https://www.uclm.es/toledo/eiia" target="_blank" rel="noopener"><img src="../assets/logos/eiia.png" alt="eiia logo"></a>
 <a class="logo-box" href="https://uclm-inaia.github.io/" target="_blank" rel="noopener"><img src="../assets/logos/inaia.png" alt="inaia logo"></a>
-<a class="logo-box" href="https://www.uclm.es/grupos/COMES" target="_blank" rel="noopener"><img src="../assets/logos/comes.png" alt="comes logo"></a>
+<a class="logo-box" href="https://www.uclm.es/grupos/COMES" target="_blank" rel="noopener"><img src="../assets/logos/comes-es.png" alt="comes logo"></a>
 <a class="logo-box" href="https://www.uclm.es/grupos/comes/transferencia/utctrames" target="_blank" rel="noopener"><img src="../assets/logos/trames.png" alt="trames logo"></a>
 </div>
 ```
@@ -39,8 +39,8 @@ RENO conecta la **escala probeta/laminado** de los ensayos biaxiales, la **micro
 ## Resultados destacados
 ```{=html}
 <div class="pub-grid">
-<article class="pub-card"><span class="tag">Research output</span><h3>Experimental evaluation of the use of cruciform specimens for biaxial stability analysis</h3><p>M.C. Serna Moreno · S. Horta Muñoz</p><p class="pub-meta">Composites Part B: Engineering 286 (2024) 111764</p><p><a href="https://doi.org/10.1016/j.compositesb.2024.111764">Open publication / record →</a></p></article>
-<article class="pub-card"><span class="tag">Research output</span><h3>Comparison of the in-plane shear response of a FRP obtained by biaxial tension-compression test and standard methods</h3><p>M.C. Serna Moreno · S. Horta Muñoz · J. García-Delgado</p><p class="pub-meta">Composites Science and Technology 276 (2026) 111519</p><p><a href="https://doi.org/10.1016/j.compscitech.2026.111519">Open publication / record →</a></p></article>
-<article class="pub-card"><span class="tag">Research output</span><h3>Effect of Relative Fiber Angles and Distances in Microscale Modelling of Crack Initiation and Propagation under Transverse and Shear Loading</h3><p>S. Horta Muñoz · M.C. Serna Moreno</p><p class="pub-meta">Materiales Compuestos · online first / ECCM22 contribution</p><p><a href="https://www.scipedia.com/profile/sergio.horta/contributions">Open publication / record →</a></p></article>
+<article class="pub-card"><span class="tag">Resultado científico</span><h3>Experimental evaluation of the use of cruciform specimens for biaxial stability analysis</h3><p>M.C. Serna Moreno · S. Horta Muñoz</p><p class="pub-meta">Composites Part B: Engineering 286 (2024) 111764</p><p><a href="https://doi.org/10.1016/j.compositesb.2024.111764">Abrir publicación / registro →</a></p></article>
+<article class="pub-card"><span class="tag">Resultado científico</span><h3>Comparison of the in-plane shear response of a FRP obtained by biaxial tension-compression test and standard methods</h3><p>M.C. Serna Moreno · S. Horta Muñoz · J. García-Delgado</p><p class="pub-meta">Composites Science and Technology 276 (2026) 111519</p><p><a href="https://doi.org/10.1016/j.compscitech.2026.111519">Abrir publicación / registro →</a></p></article>
+<article class="pub-card"><span class="tag">Resultado científico</span><h3>Effect of Relative Fiber Angles and Distances in Microscale Modelling of Crack Initiation and Propagation under Transverse and Shear Loading</h3><p>S. Horta Muñoz · M.C. Serna Moreno</p><p class="pub-meta">Materiales Compuestos · online first / comunicación ECCM22</p><p><a href="https://www.scipedia.com/profile/sergio.horta/contributions">Abrir publicación / registro →</a></p></article>
 </div>
 ```

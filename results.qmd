@@ -26,6 +26,12 @@ toc: true
 </div>
 ```
 
+## Biaxial stability
+
+```{=html}
+<div class="media-row reverse"><div class="media-image"><img src="assets/photos/buckling-mode-2024.png" alt="Measured out-of-plane buckling mode of the central region of a cruciform specimen."><div class="caption">Out-of-plane displacement field associated with biaxial instability. Source: Serna Moreno & Horta Muñoz, <em>Composites Part B: Engineering</em> 286 (2024) 111764.</div></div><div><h3>Full-field observation of buckling</h3><p>Digital Image Correlation makes it possible to identify the critical response and the spatial buckling mode of the biaxially loaded region, supporting the use of cruciform specimens for stability analysis.</p></div></div>
+```
+
 ## Experimental progress
 
 ```{=html}
